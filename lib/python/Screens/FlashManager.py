@@ -853,7 +853,7 @@ class FlashImage(Screen, ProtectedScreen):
 			else:
 				mtdKernel = BoxInfo.getItem("mtdkernel")
 				mtdRootFS = BoxInfo.getItem("mtdrootfs")
-				if BoxInfo.getItem("model") in ("dreamone", "dreamtwo"):
+				if BoxInfo.getItem("DreamOneTwo"):
 					try:
 						with open("/proc/cmdline") as fd:
 							for arg in fd.read().split():
@@ -862,7 +862,15 @@ class FlashImage(Screen, ProtectedScreen):
 									break
 					except OSError:
 						pass
-			if BoxInfo.getItem("HasKexecMultiboot"):
+			sharedKernel = rootSubDir and any("kernelpolicy=slot1" in x.split() for x in bootSlots[self.slotCode].get("cmdline", {}).values())
+			if sharedKernel and (not currentSlot or not currentSlot.isdecimal() or not 1 <= int(currentSlot) <= 32):
+				self.session.openWithCallback(self.keyCancel, MessageBox, _("The running image slot could not be identified. Nothing was flashed."), type=MessageBox.TYPE_ERROR, windowTitle=self.getTitle())
+				return
+			if sharedKernel:
+				cmdArgs = [f"-r{mtdRootFS}", f"-c{currentSlot}", f"-m{self.slotCode}"]
+				if self.slotCode == "1":
+					cmdArgs.append(f"-k{mtdKernel}")
+			elif BoxInfo.getItem("HasKexecMultiboot"):
 				if self.slotCode == "R":
 					cmdArgs = ["-r", "-k", "-f"]
 					Console().ePopen([UMOUNT, UMOUNT, "/proc/cmdline"])
@@ -870,9 +878,9 @@ class FlashImage(Screen, ProtectedScreen):
 					cmdArgs = ["-r%s" % mtdRootFS, "-k", "-m%s" % self.slotCode]
 					if "uuid" in bootSlots[self.slotCode] and "mmcblk" not in mtdRootFS:
 						cmdArgs.insert(2, "-s%s/linuxrootfs" % BoxInfo.getItem("model")[2:])
-			elif BoxInfo.getItem("model") in ("dreamone", "dreamtwo") and not BoxInfo.getItem("HasGPT"):  # Temp solution ofgwrite auto detection not ready.
+			elif BoxInfo.getItem("DreamOneTwo") and not BoxInfo.getItem("HasGPT"):  # Temp solution ofgwrite auto detection not ready.
 				cmdArgs = ["-r%s" % mtdRootFS, "-k%s" % mtdKernel]
-			elif BoxInfo.getItem("model") in ("dreamone", "dreamtwo") and BoxInfo.getItem("HasGPT"):  # Temp solution ofgwrite auto detection not ready.
+			elif BoxInfo.getItem("DreamOneTwo") and BoxInfo.getItem("HasGPT"):  # Temp solution ofgwrite auto detection not ready.
 				cmdArgs = ["-r%s" % mtdRootFS, "-a"]
 			elif BoxInfo.getItem("model") in ("dm820", "dm7080"):
 				if rootSubDir is None:
@@ -912,7 +920,7 @@ class FlashImage(Screen, ProtectedScreen):
 		self.containerOFGWrite = None
 		if retVal == 0:
 			slotCode = getattr(self, "slotCode", None)
-			if slotCode and BoxInfo.getItem("model") in ("dreamone", "dreamtwo") and BoxInfo.getItem("HasGPT"):
+			if slotCode and ((BoxInfo.getItem("DreamOneTwo") and BoxInfo.getItem("HasGPT")) or any("kernelpolicy=slot1" in x.split() for x in (MultiBoot.getBootSlots() or {}).get(slotCode, {}).get("cmdline", {}).values())):
 				MultiBoot.updateDreamBootSection(slotCode)
 			self["header"].setText(_("Flashing image successful"))
 			self["summary_header"].setText(self["header"].getText())
