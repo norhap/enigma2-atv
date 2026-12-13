@@ -10,7 +10,7 @@ from re import fullmatch, search
 from sys import version as pyversion
 from time import localtime, strftime
 
-from enigma import Misc_Options, eDBoxLCD, eDVBCIInterfaces, eDVBCSAEngine, eDVBResourceManager, eGetEnigmaDebugLvl, getE2Rev, getOARev
+from enigma import Misc_Options, eDBoxLCD, eDVBCIInterfaces, eDVBResourceManager, eGetEnigmaDebugLvl, getE2Rev, getOARev
 
 from Tools.Directories import SCOPE_LIBDIR, SCOPE_SKINS, fileCheck, fileExists, fileHas, fileReadLine, fileReadLines, isPluginInstalled, pathExists, resolveFilename
 from Tools.MultiBoot import MultiBoot
@@ -227,7 +227,7 @@ class BoxInformation:  # To maintain data integrity class variables should not b
 			else:
 				result = _("%s MHz") % " / ".join(str(int(x)) for x in speeds)
 			for device in glob("/sys/class/thermal/cooling_device*"):
-				if fileReadLine(f"{device}/type", default="", source=MODULE_NAME).startswith("thermal-cpufreq"):
+				if fileReadLine(f"{device}/type", default="", source=MODULE_NAME).startswith(("thermal-cpufreq", "cpufreq-")):
 					state = fileReadLine(f"{device}/cur_state", default="0", source=MODULE_NAME)
 					if state.isdigit() and int(state) > 0:
 						result = f"{result} ({_("throttled")})"
@@ -242,6 +242,8 @@ class BoxInformation:  # To maintain data integrity class variables should not b
 			result = _("HiSilicon")
 		elif socFamily.startswith("smp"):
 			result = _("Sigma Designs")
+		elif socFamily in ("gxbb",):  # Amlogic on the mainline kernel, without AmlogicFamily
+			result = _("Amlogic")
 		elif socFamily.startswith("bcm") or self.getItem("brand") == "rpi":
 			result = _("Broadcom")
 		else:
@@ -606,9 +608,9 @@ except Exception:
 commitLogs = [
 	("OpenATV Enigma2", f"https://api.github.com/repos/openatv/enigma2/commits{branch}"),
 	("OE-Alliance Core", f"https://api.github.com/repos/oe-alliance/oe-alliance-core/commits{oaBranch}"),
-	("OE-Alliance Plugins", "https://api.github.com/repos/oe-alliance/oe-alliance-plugins/commits"),
-	("Enigma2 Plugins", "https://api.github.com/repos/oe-alliance/enigma2-plugins/commits"),
-	("OpenWebif", "https://api.github.com/repos/E2OpenPlugins/e2openplugin-OpenWebif/commits"),
+	("OE-Alliance Plugins", "https://api.github.com/search/commits?q=org:oe-alliance-plugins+is:public&sort=committer-date&order=desc&per_page=30"),
+	("OE-Mirrors", "https://api.github.com/search/commits?q=org:oe-mirrors+is:public&sort=committer-date&order=desc&per_page=30"),
+	("OpenWebif", "https://api.github.com/repos/oe-alliance/OpenWebif/commits"),
 	("MetrixHD Skin", "https://api.github.com/repos/openatv/MetrixHD/commits")
 ]
 BoxInfo.setItem("InformationCommitLogs", commitLogs)
@@ -632,6 +634,7 @@ BoxInfo.setItem("CanMeasureFrontendInputPower", eDVBResourceManager.getInstance(
 BoxInfo.setItem("canMultiBoot", MultiBoot.canMultiBoot())
 BoxInfo.setItem("HasNewNativeMultiboot", exists("/.newMB"))
 BoxInfo.setItem("HasKexecMultiboot", fileHas("/proc/cmdline", "kexec=1"))
+BoxInfo.setItem("HasSoftCSA", exists("/sys/module/dmxcsa"))
 BoxInfo.setItem("cankexec", BoxInfo.getItem("kexecmb") and fileExists("/usr/bin/kernel_auto.bin") and fileExists("/usr/bin/STARTUP.cpio.gz") and not BoxInfo.getItem("HasKexecMultiboot"))
 BoxInfo.setItem("HasChkrootMultiboot", (MultiBoot.isFat32("/dev/block/by-name/others") or fileExists("/dev/block/by-name/startup")) and not BoxInfo.getItem("DreamOneTwo"))
 BoxInfo.setItem("canchkroot", (BoxInfo.getItem("hasUBIMB") or fileExists("/dev/block/by-name/others")) and not BoxInfo.getItem("HasChkrootMultiboot") and not fileExists("/etc/.disableChkroot"))
@@ -671,7 +674,6 @@ BoxInfo.setItem("HaveCISSL", fileCheck("/etc/ssl/certs/customer.pem") and fileCh
 BoxInfo.setItem("HaveID", fileCheck("/etc/.id"))
 BoxInfo.setItem("HAVEINITCAM", hasInitCam())
 BoxInfo.setItem("HAVEINITCARDSERVER", hasInitCardServer())
-BoxInfo.setItem("HasSoftCSA", eDVBCSAEngine.isAvailable() or eDVBCSAEngine.isDisabled())
 BoxInfo.setItem("HaveTouchSensor", MACHINEBUILD in ("dm520", "dm525", "dm900", "dm920"))
 BoxInfo.setItem("HDMICEC", fileExists("/dev/hdmi_cec") or fileExists("/dev/cec") or fileExists("/dev/misc/hdmi_cec0"))
 BoxInfo.setItem("HDMIin", BoxInfo.getItem("hdmifhdin") or BoxInfo.getItem("hdmihdin"))
@@ -700,6 +702,7 @@ BoxInfo.setItem("Power4x7Standby", fileExists("/proc/stb/fp/power4x7standby"))
 BoxInfo.setItem("Power4x7Suspend", fileExists("/proc/stb/fp/power4x7suspend"))
 BoxInfo.setItem("PowerLed", fileExists("/proc/stb/power/powerled"))
 BoxInfo.setItem("PowerLed2", fileExists("/proc/stb/power/powerled2"))
+BoxInfo.setItem("PowerLedRecordingBlink", fileExists("/sys/module/ledtrig_stbfp/parameters/blink"))
 BoxInfo.setItem("RecoveryMode", fileCheck("/proc/stb/fp/boot_mode") or BoxInfo.getItem("DreamOneTwo"))
 BoxInfo.setItem("Satfinder", isPluginInstalled("Satfinder"))
 BoxInfo.setItem("SmallFlash", BoxInfo.getItem("smallflash"))
