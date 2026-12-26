@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 11:43+0000\n"
 "PO-Revision-Date: 2026-12-18 13:51+0000\n"
 "Last-Translator: pololoko111 <pololoko111@o2.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/pl/>\n"
@@ -113,6 +113,14 @@ msgid "# = Reboot required if this item is changed."
 msgstr "# = Wymagane ponowne uruchomienie w przypadku zmiany tego elementu."
 
 #, python-format
+msgid "%(count)d of %(total)d selected movies is being recorded."
+msgid_plural "%(count)d of %(total)d selected movies are being recorded."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#. TRANSLATORS: Virtual folder title, %(title)s is the folder name and %(count)d the number of movies.
+#, python-format
 msgid "%(title)s (%(count)d)"
 msgstr "%(title)s (%(count)d)"
 
@@ -138,14 +146,17 @@ msgstr[0] "%.2f Sekunda"
 msgstr[1] "%.2f Sekundy"
 msgstr[2] "%.2f Sekund"
 
+#. TRANSLATORS: Short date, the numbers are day and month.
 #, python-format
 msgid "%02d.%02d."
 msgstr "%02d.%02d."
 
+#. TRANSLATORS: Date, the numbers are day, month and year.
 #, python-format
 msgid "%02d.%02d.%d"
 msgstr "%02d.%02d.%d"
 
+#. TRANSLATORS: Time, the numbers are hours and minutes.
 #, python-format
 msgid "%02d:%02d"
 msgstr "%02d:%02d"
@@ -171,12 +182,14 @@ msgstr "%A %d %B"
 msgid "%H:%M"
 msgstr "%H:%M"
 
+#. TRANSLATORS: This is a strftime date format, translate it to the local date order.
 msgid "%Y-%m-%d"
 msgstr "%Y-%m-%d"
 
 msgid "%a"
 msgstr "%a"
 
+#. TRANSLATORS: This is a strftime format: short weekday and day of the month.
 msgid "%a %d"
 msgstr "%a %d"
 
@@ -186,6 +199,7 @@ msgstr "%a %d %B"
 msgid "%a %d %b"
 msgstr "%a %d %b"
 
+#. TRANSLATORS: Margin before, event duration and margin after the event in minutes.
 #, python-format
 msgid "%d + %d + %d Minute"
 msgid_plural "%d + %d + %d Minutes"
@@ -342,9 +356,17 @@ msgstr "%d kB"
 msgid "%d min"
 msgstr "%d min"
 
+#. TRANSLATORS: %d is the number of minutes recorded so far of a running recording.
 #, python-format
 msgid "%d min recorded"
 msgstr "Nagrano %d min"
+
+#, python-format
+msgid "%d movie"
+msgid_plural "%d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "%d movie selected"
@@ -352,10 +374,6 @@ msgid_plural "%d movies selected"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
-
-#, python-format
-msgid "%d movies"
-msgstr "%d filmów"
 
 #, python-format
 msgid "%d ms"
@@ -368,6 +386,7 @@ msgstr[0] "Znaleziono %d sieć."
 msgstr[1] "Znaleziono %d sieci."
 msgstr[2] "Znaleziono %d sieci."
 
+#. TRANSLATORS: %d is the number of new recordings in the folder, shown in the folder row.
 #, python-format
 msgid "%d new"
 msgstr "%d nowych"
@@ -383,10 +402,6 @@ msgstr "%d z %d kanałów zawierało multipleks DAB+"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d z %d źródeł ukończono"
-
-#, python-format
-msgid "%d of %d selected movies are being recorded."
-msgstr "Zaznaczone filmy w trakcie nagrywania: %d z %d."
 
 #, python-format
 msgid "%d package found."
@@ -520,6 +535,13 @@ msgid "%d times"
 msgstr "%d razy"
 
 #, python-format
+msgid "%d unchanged or incomplete entry was skipped."
+msgid_plural "%d unchanged or incomplete entries were skipped."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#, python-format
 msgid "%d.%03d GB"
 msgstr "%d.%03d GB"
 
@@ -529,6 +551,7 @@ msgstr "%d.%B %Y"
 msgid "%e/%m, %-H:%M"
 msgstr "%e/%m, %-H:%M"
 
+#. TRANSLATORS: Short date of the past week, %s is the weekday followed by day and month numbers.
 #, python-format
 msgid "%s %02d.%02d."
 msgstr "%s %02d.%02d."
@@ -553,6 +576,7 @@ msgstr "%s %s ir myszy"
 msgid "%s %s remote control (native)"
 msgstr "%s %s pilot zdalnego sterowania (podstawowy)"
 
+#. TRANSLATORS: File size, the first %s is the number and the second %s the unit prefix such as "M" or "G".
 #, python-format
 msgid "%s %sB"
 msgstr "%s %sB"
@@ -646,6 +670,7 @@ msgstr "%s jest obecnie zatrzymany lub niedostępny. Naciśnij ZIELONY, aby go u
 msgid "%s is no longer used. Should it be deleted?"
 msgstr "%s nie jest już używany. Powinien być usunięty?"
 
+#. TRANSLATORS: %s is the name of a remote control button, "long" means a long key press.
 #, python-format
 msgid "%s long"
 msgstr "%s długo"
@@ -665,6 +690,7 @@ msgstr "Wersja %s"
 msgid "%s webif disabled"
 msgstr "%s webif wyłączony"
 
+#. TRANSLATORS: %s is an optional "+" sign and %d the minutes left of the event.
 #, python-format
 msgid "%s%d min"
 msgstr "%s%d min"
@@ -678,6 +704,7 @@ msgstr "%s%s(Domyślnie: %s)"
 msgid "%s. (Lowest)"
 msgstr "%s. (Najniższy)"
 
+#. TRANSLATORS: Position in the playlist, number of entries and the movie name.
 #, python-format
 msgid "%s/%s: %s"
 msgstr "%s/%s: %s"
@@ -1050,6 +1077,7 @@ msgstr "Słowo kontrolne dotarło za późno, nie można bardziej opóźnić odt
 msgid "A control word arrived too late, playback is now delayed further"
 msgstr "Słowo kontrolne dotarło za późno, odtwarzanie zostało dodatkowo opóźnione"
 
+#. TRANSLATORS: The first %s is the word "not" or empty and the second %s the crash log folder.
 #, python-format
 msgid "A crash log was %s created in '%s'"
 msgstr "Log awarii %s został utworzony w ‘%s’"
@@ -1862,16 +1890,16 @@ msgstr "Umożliwia %s %s na regularne przechowywanie danych EPG."
 msgid "Allows the TV remote to be used to control the receiver."
 msgstr "Umożliwia sterowanie odbiornikiem za pomocą pilota telewizora."
 
-msgid "Allows you to adjust the amount of time the resolution information display on screen."
+msgid "Allows you to adjust how long the resolution information is displayed on screen."
 msgstr "Umożliwia dostosowanie czasu wyświetlania informacji o rozdzielczości na ekranie."
 
-msgid "Allows you to enable the GStreamer debug log. They contain very detailed information of everything the GStreamer system does."
+msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
 msgstr "Umożliwia włączenie debugowania GStreamera. Zawierają bardzo szczegółowe informacje o wszystkim, co robi system GStreamer."
 
-msgid "Allows you to enable the GStreamer pipeline graphs. These are .dot files that describe the topology of your pipeline, along with the caps negotiated in each link."
+msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
 msgstr "Umożliwia włączenie wykresów potoku GStreamer. Są to pliki .dot, które opisują topologię potoku wraz z limitami wynegocjowanymi w każdym łączu."
 
-msgid "Allows you to enable the debug log. They contain very detailed information of everything the system does."
+msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
 msgstr "Umożliwia włączenie debugowania. Zawierają bardzo szczegółowe informacje o wszystkim co robi system."
 
 msgid "Allows you to enable/disable displaying icons on the front panel."
@@ -1880,10 +1908,11 @@ msgstr "Umożliwia włączenie/wyłączenie wyświetlania ikon na wyświetlaczu 
 msgid "Allows you to hide the extensions of known file types."
 msgstr "Pozwala ukryć rozszerzenia znanych typów plików."
 
-msgid "Allows you to set the maximum size of the Debug log size (MB). When that size is reached, a new file will be created."
+#, fuzzy
+msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
 msgstr "Umożliwia ustawienie maksymalnej wielkości rozmiaru dziennika zdarzeń (MB). Kiedy ten rozmiar zostanie osiągnięty, zostanie utworzony nowy plik."
 
-msgid "Allows you to show/hide Log Manager in the Extension Menu screen (BLUE button)."
+msgid "When enabled, show the Log Manager option in the Extensions screen."
 msgstr "Umożliwia pokazanie/ukrycie menedżera logów na ekranie Menu rozszerzeń (przycisk NIEBIESKI)."
 
 msgid "Allows you to show/hide OScam/CCcam in the Extension Menu screen (BLUE button)."
@@ -2058,9 +2087,13 @@ msgstr "Jakiekolwiek nagrania"
 msgid "Aperture F number"
 msgstr "Wartość przesłony F"
 
+#. TRANSLATORS: %(action)s is the name of the menu action and %(count)d the number of selected movies.
 #, python-format
-msgid "Apply '%(action)s' to %(count)d selected movies?"
-msgstr "Zastosować '%(action)s' do %(count)d wybranych filmów?"
+msgid "Apply '%(action)s' to %(count)d selected movie?"
+msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Apply any changes to the active locale/language and exit"
 msgstr "Zastosuj wszelkie zmiany do aktywnych ustawień regionalnych/języka i wyjdź"
@@ -2107,6 +2140,7 @@ msgstr "Czy na pewno chcesz anulować wszystkie cięcia i znaczniki?"
 msgid "Are you sure to purge all deleted user bouquets?"
 msgstr "Czy na pewno chcesz wyczyścić wszystkie skasowane listy kanałów?"
 
+#. TRANSLATORS: Orbital position of the satellite, for example 19.2°E.
 #, python-format
 msgid "Are you sure to remove all %d.%d%s%s services?"
 msgstr "Czy na pewno chcesz usunąć wszystkie kanały z satelity %d.%d%s%s?"
@@ -2715,7 +2749,7 @@ msgstr "Baskijski"
 msgid "Battery"
 msgstr "Bateria"
 
-msgid "Before changing these settings try to disable any overscan settings on th TV / display screen. To calibrate the On-Screen-Display (OSD) adjust the position and size values until the red box is *just* visible and touches the edges of the screen."
+msgid "Before changing these settings try to disable any overscan settings on the TV / display screen. To calibrate the On-Screen-Display (OSD) adjust the position and size values until the red box is *just* visible and touches the edges of the screen."
 msgstr "Przed zmianą tych ustawień spróbuj wyłączyć wszelkie ustawienia overscan na ekranie telewizora/wyświetlacza. Aby skalibrować menu ekranowe (OSD), dostosuj wartości położenia i rozmiaru, aż czerwone pole będzie *tylko* widoczne i dotknie krawędzi ekranu."
 
 msgid "Begin time"
@@ -2806,6 +2840,12 @@ msgstr "Czarna lista"
 msgid "Blank screen"
 msgstr "Pusty ekran"
 
+msgid "Blink the display while recording"
+msgstr ""
+
+msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+msgstr ""
+
 msgid "Blink the power LED while recording"
 msgstr "Migaj diodą zasilania podczas nagrywania"
 
@@ -2862,6 +2902,7 @@ msgstr "Zakładka dodana."
 msgid "Bookmark removed."
 msgstr "Zakładka usunięta."
 
+#. TRANSLATORS: %s is the folder path of the bookmark.
 #, python-format
 msgid "Bookmark: %s"
 msgstr "Zakładka: %s"
@@ -3441,7 +3482,7 @@ msgstr "Anuluj wszystkie zmienione ustawienia i zamknij wszystkie menu"
 msgid "Cancel any changed tags and exit"
 msgstr "Anuluj wszystkie zmiany znaczników i wyjdź"
 
-msgid "Cancel any changes the active locale/language and exit all menus"
+msgid "Cancel any changes to the active locale/language and exit all menus"
 msgstr "Anuluj wszelkie zmiany aktywnych ustawień regionalnych/języka i zamknij wszystkie menu"
 
 msgid "Cancel any changes to the active locale/language and exit"
@@ -3663,6 +3704,9 @@ msgstr "Zmień skórkę"
 msgid "Change slots"
 msgstr "Zmień sloty"
 
+msgid "Change sorting for all folders"
+msgstr ""
+
 msgid "Change step size"
 msgstr "Zmień rozmiar skoku"
 
@@ -3805,9 +3849,6 @@ msgstr "Rozdz."
 msgid "Chapter"
 msgstr "Rozdział"
 
-msgid "Chapter markers and playback position"
-msgstr "Znaczniki rozdziałów i pozycja odtwarzania"
-
 msgid "Character device"
 msgstr "Urządzenie znakowe"
 
@@ -3919,7 +3960,7 @@ msgid "Choice List Selection Actions"
 msgstr "Akcje wyboru listy wyboru"
 
 #, python-format
-msgid "Choice where to put \"%s\""
+msgid "Choose where to put \"%s\""
 msgstr "Wybierz, gdzie umieścić \"%s\""
 
 msgid "Choose Tuner"
@@ -3952,7 +3993,7 @@ msgstr "Wybierz domyślny sposób sortowania tej kolekcji. Menu widoku tymczasow
 msgid "Choose the fallback font."
 msgstr "Wybierz czcionkę zapasową."
 
-msgid "Choose the location for crash and debug logs."
+msgid "Choose the location for crash and debug log files."
 msgstr "Wybierz lokalizację logów awarii i debugowania."
 
 msgid "Choose the location where the EPG data will be stored when the %s %s is shut down. The location must be available at boot time."
@@ -4121,7 +4162,7 @@ msgstr "Klonuj obraz TV na LCD"
 msgid "Close"
 msgstr "Zamknij"
 
-msgid "Close CA device at programm end"
+msgid "Close CA device at program end"
 msgstr "Zamknij urządzenie CA po zakończeniu programu"
 
 msgid "Close PiP on exit"
@@ -4335,9 +4376,13 @@ msgstr "Kompletny"
 msgid "Complete Backup"
 msgstr "Kopia zapasowa systemu"
 
+#. TRANSLATORS: %(done)d is the number of finished movies and %(total)d the number of movies in the job.
 #, python-format
-msgid "Completed: %(done)d of %(total)d movies"
-msgstr "Ukończono: %(done)d z %(total)d filmów"
+msgid "Completed: %(done)d of %(total)d movie"
+msgid_plural "Completed: %(done)d of %(total)d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Complex (allows mixing audio tracks and aspects)"
 msgstr "Kompleksowe (pozwala miksować ścieżki i rodzaje audio)"
@@ -5005,7 +5050,7 @@ msgstr "Skopiować następujące %d katalogi/pliki?"
 msgid "Copying files"
 msgstr "Kopiowanie plików"
 
-msgid "Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Typical core dump size is 110 MB so adjust maximum space used and choose proper location."
+msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
 msgstr "Zrzuty pamięci są pomocne dla programistów w przypadku awarii typu FATAL SIGNAL w kodzie C++. Typowy zrzut pamięci zajmuje około 110 MB, więc dostosuj maksymalne wykorzystywane miejsce i wybierz odpowiednią lokalizację."
 
 msgid "Cornish"
@@ -5161,6 +5206,13 @@ msgstr "Tworzenie zrzutu kernel."
 
 msgid "Create missing EIT file"
 msgstr "Utwórz brakujący plik EIT"
+
+#, python-format
+msgid "Create missing EIT file for %d movie"
+msgid_plural "Create missing EIT files for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Create missing EIT files"
 msgstr "Utwórz brakujące pliki EIT"
@@ -5443,6 +5495,7 @@ msgstr "Dostosuj ustawienia osobiste Enigma2"
 msgid "Cut"
 msgstr "Wytnij"
 
+#. TRANSLATORS: Number of a cut copy, %s is the three digit number from the filename (for example 001).
 #, python-format
 msgid "Cut %s"
 msgstr "Wytnij %s"
@@ -5461,6 +5514,9 @@ msgstr "Edytor listy cięć"
 
 msgid "Cutlist editor..."
 msgstr "Edytor listy cięć..."
+
+msgid "Cuts and the resume position are kept."
+msgstr ""
 
 msgid "Cyan"
 msgstr "Cyjan"
@@ -5748,7 +5804,7 @@ msgstr "Debug %d/%d"
 msgid "Debug Information"
 msgstr "Debugowanie"
 
-msgid "Debug Log Content"
+msgid "Debug Log Files"
 msgstr "Zawartość Dziennika Debugowania"
 
 msgid "Debug Log Information"
@@ -5760,8 +5816,8 @@ msgstr "Akcje informacji o dzienniku debugowania"
 msgid "Debug Logs"
 msgstr "Logi Diagnostyczne"
 
-msgid "Debug log time format *"
-msgstr "Format czasu w logu debugowania *"
+msgid "Debug log time format"
+msgstr "Format czasu w logu debugowania"
 
 msgid "Decoder start delay"
 msgstr "Opóźnienie startu dekodera"
@@ -5775,7 +5831,7 @@ msgstr "Wyłącz"
 msgid "Default"
 msgstr "Domyślny"
 
-msgid "Default  (keymap.xml)"
+msgid "Default (keymap.xml)"
 msgstr "Domyślny (keymap.xml)"
 
 msgid "Default 'After event' *"
@@ -6082,6 +6138,9 @@ msgstr "Usuń tylko wybrany plik"
 msgid "Delete only movies not being recorded"
 msgstr "Usuń tylko filmy, które nie są nagrywane"
 
+msgid "Delete permanently"
+msgstr ""
+
 msgid "Delete play list entry"
 msgstr "Usuń pozycję z listy"
 
@@ -6212,8 +6271,11 @@ msgid "Deselect only highlighted file"
 msgstr "Odznacz tylko wybrany plik"
 
 #, python-format
-msgid "Deselected packages usually occur because those packaged are incompatible with existing packages. While this is mostly harmless it is possible that your %s %s may experience issues."
+msgid "Deselected packages usually occur because those packages are incompatible with existing packages. While this is mostly harmless it is possible that your %s %s may experience issues."
 msgstr "Odznaczone pakiety zwykle występują, ponieważ te spakowane są niezgodne z istniejącymi pakietami. Chociaż jest to w większości nieszkodliwe, możliwe jest, że %s %s może napotkać problemy."
+
+msgid "Design"
+msgstr ""
 
 msgid "Destination of fallback remote receiver for ATSC"
 msgstr "Lokalizacja zdalnego odbiornika dla ATSC"
@@ -6227,7 +6289,7 @@ msgstr "Lokalizacja zdalnego odbiornika dla DVB-T"
 msgid "Destination of fallback remote receiver."
 msgstr "Lokalizacja zdalnego odbiornika."
 
-msgid "Detail of GStreamer log."
+msgid "Select the level of detail to be added to the GStreamer log files."
 msgstr "Szczegóły logu GStreamer."
 
 msgid "Details"
@@ -7130,8 +7192,11 @@ msgid "Edit play queue"
 msgstr "Edytuj kolejkę odtwarzania"
 
 #, python-format
-msgid "Edit play queue (%d movies)"
-msgstr "Edytuj kolejkę odtwarzania (filmy: %d)"
+msgid "Edit play queue (%d movie)"
+msgid_plural "Edit play queue (%d movies)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Edit recording information"
 msgstr "Edytuj informacje o nagraniu"
@@ -7269,11 +7334,11 @@ msgstr "Włącz ostrość animacji"
 msgid "Enable FreeSat EPG"
 msgstr "Włącz FreeSat EPG"
 
-msgid "Enable GStreamer debug log *"
-msgstr "Włącz dziennik debugowania GStreamera *"
+msgid "Enable GStreamer debug log"
+msgstr "Włącz dziennik debugowania GStreamera"
 
-msgid "Enable GStreamer pipeline graphs *"
-msgstr "Włącz wykresy potoku GStreamer *"
+msgid "Enable GStreamer pipeline graphs"
+msgstr "Włącz wykresy potoku GStreamer"
 
 msgid "Enable IceTV"
 msgstr "Włącz IceTV"
@@ -7372,8 +7437,8 @@ msgstr "Włącz obsługę rozdziałów dla plików wideo"
 msgid "Enable command line function"
 msgstr "Włącz funkcję wiersza poleceń"
 
-msgid "Enable core dumps *"
-msgstr "Włącz zrzuty pamięci *"
+msgid "Enable core dumps"
+msgstr "Włącz zrzuty pamięci"
 
 msgid "Enable cut file support for audio files"
 msgstr "Włącz obsługę cięcia plików dla plików audio"
@@ -7389,9 +7454,6 @@ msgstr "Włącz obsługę plików ciętych dla plików innych niż *.ts, np. mp4
 
 msgid "Enable debug log"
 msgstr "Włącz dziennik debugowania"
-
-msgid "Enable debug log *"
-msgstr "Włącz dziennik debugowania *"
 
 msgid "Enable digital downmix"
 msgstr "Włącz cyfrowy downmix"
@@ -7453,64 +7515,64 @@ msgstr "Włącz buforowanie teletekstu"
 msgid "Enable the advanced HDMI-CEC setting options."
 msgstr "Włącz zaawansowane opcje HDMI CEC."
 
-msgid "Enable this option to add MultiBoot information detected during system boot to the debug log file."
+msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać informacje MultiBoot wykryte podczas uruchamiania systemu do pliku dziennika debugowania."
 
-msgid "Enable this option to add action map / remote control mapping data to the debug log file."
+msgid "When enabled, action map data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dane map akcji / mapowania zdalnego sterowania do pliku dziennika debugowania."
 
-msgid "Enable this option to add bouquet database information to the debug log file."
+msgid "When enabled, bouquet database information will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać informacje o bazie danych list kanałów do pliku dziennika debugowania."
 
-msgid "Enable this option to add detailed DAB+ receiver, packet, MOT and SPI information to the debug log file."
+msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać szczegółowe informacje o odbiorniku DAB+, pakietach, MOT i SPI do pliku dziennika debugowania."
 
-msgid "Enable this option to add extra DVB details to the debug log file."
+msgid "When enabled, extra DVB details will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dodatkowe szczegóły DVB do pliku dziennika debugowania."
 
-msgid "Enable this option to add extra DVB scan data to the debug log file."
+msgid "When enabled, extra DVB scan data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dodatkowe dane skanowania DVB do pliku dziennika debugowania."
 
-msgid "Enable this option to add extra DVB time sync data to the debug log file."
+msgid "When enabled, extra DVB time sync data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dodatkowe dane synchronizacji czasu DVB do pliku dziennika debugowania."
 
-msgid "Enable this option to add extra EPG data to the debug log file."
+msgid "When enabled, extra EPG data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dodatkowe dane EPG do pliku dziennika debugowania."
 
-msgid "Enable this option to add extra teletext details to the debug log file."
+msgid "When enabled, extra teletext details will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dodatkowe szczegóły telegazety do pliku dziennika debugowania."
 
-msgid "Enable this option to add international language and country load information detected during system boot to the debug log file."
+msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać informacje o obciążeniu języka międzynarodowego i kraju wykryte podczas uruchamiania systemu do pliku dziennika debugowania."
 
-msgid "Enable this option to add keyboard key map data to the debug log file."
+msgid "When enabled, available keyboard key map file details will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dane mapy klawiatury do pliku dziennika debugowania."
 
-msgid "Enable this option to add network information to the debug log file."
+msgid "When enabled, network information will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać informacje o sieci do pliku dziennika debugowania."
 
-msgid "Enable this option to add opkg output data to the debug log file."
+msgid "When enabled, opkg package manager output data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dane wyjściowe opkg do pliku dziennika debugowania."
 
-msgid "Enable this option to add remote control data to the debug log file."
+msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dane zdalnego sterowania do pliku dziennika debugowania."
 
-msgid "Enable this option to add screen names and resolution data to the debug log file."
+msgid "When enabled, screen names and resolution data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać nazwy ekranów i dane rozdzielczości do pliku dziennika debugowania."
 
-msgid "Enable this option to add seek/time shift debugging data to the debug log file."
+msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dodatkowe dane diagnostyczne dotyczące przewijania i timeshift do pliku dziennika debugowania."
 
-msgid "Enable this option to add storage device information detected during system boot and hot plug events to the debug log file."
+msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać informacje o urządzeniu pamięci masowej wykrytym podczas rozruchu systemu i zdarzeń podłączania na gorąco do pliku dziennika debugowania."
 
-msgid "Enable this option to add text encoding information to the debug log file."
+msgid "When enabled, text encoding information will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać informacje o kodowaniu tekstu do pliku dziennika debugowania."
 
-msgid "Enable this option to add timer debugging data to the debug log file."
+msgid "When enabled, timer debugging data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać dane debugowania timera do pliku dziennika debugowania."
 
-msgid "Enable this option to add verbose SEC/DiSEqC debug data to the debug log file."
+msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
 msgstr "Włącz tę opcję, aby dodać szczegółowe dane debugowania SEC/DiSEqC do pliku dziennika debugowania."
 
 msgid "Enable this option to show all the available Information screens in the Information menu item list."
@@ -7850,58 +7912,72 @@ msgstr "Erotyczny"
 msgid "Error"
 msgstr "Błąd"
 
+#. TRANSLATORS: %d is the system error number and %s the system error text.
 #, python-format
 msgid "Error %d: %s"
 msgstr "Błąd %d: %s"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: File '%s' cannot be opened!  (%s)"
 msgstr "Błąd %d: Plik '%s' nie może zostać otwarty!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Log file '%s' not deleted!  (%s)"
 msgstr "Błąd 1%d: Plik logu '2%s' nie został usunięty!  (3%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: System information file '%s' can't be read!  (%s)"
 msgstr "Błąd %d: Plik informacji systemowych '%s' nie może być odczytany!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to change password!  (%s)"
 msgstr "Błąd %d: Nie udało się zmienić hasła!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to check space!  (%s)"
 msgstr "Błąd %d: Nie można sprawdzić miejsca! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to create directory '%s'!  (%s)"
 msgstr "Błąd %d: Nie udało się utworzyć katalogu '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to create package directory '%s'!  (%s)"
 msgstr "Błąd %d: Nie można utworzyć katalogu pakietu '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to delete downloaded image '%s'!  (%s)"
 msgstr "Błąd %d: Nie udało się usunąć pobranego systemu '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to link '%s' as '%s'!  (%s)"
 msgstr "Błąd %d: Nie udało się zlinkować '%s' jako '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to read '%s'!  (%s)"
 msgstr "Błąd %d: Nie można odczytać '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to rename directory/file '%s' to '%s'!  (%s)"
 msgstr "Błąd %d: Nie można zmienić nazwy katalogu/pliku '%s' na '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to rename related file '%s' to '%s'!  (%s)"
 msgstr "Błąd %d: Nie udało się zmienić nazwy powiązanego pliku '%s' na '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to set access mode on '%s'!  (%s)"
 msgstr "Błąd %d: Nie udało się ustawić trybu dostępu na '%s'!  (%s)"
@@ -7910,10 +7986,12 @@ msgstr "Błąd %d: Nie udało się ustawić trybu dostępu na '%s'!  (%s)"
 msgid "Error %d: Unable to start 'passwd' command!"
 msgstr "Błąd %d: Nie udało się uruchomić polecenia 'passwd'!"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %s: Unable to get information for '%s'!  (%s)"
 msgstr "Błąd %s: Nie udało się uzyskać informacji dla '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %s: Unable to retrieve the '%s' file!  (%s)"
 msgstr "Błąd %s: Nie można odzyskać '%s' pliku!  (%s)"
@@ -8110,7 +8188,7 @@ msgstr "Błąd: Wystąpił problem z zapisem '%s'!"
 msgid "Error: There was an issue in the reset of the feeds! Please reboot the %s %s and check the file system for any errors before trying this command again."
 msgstr "Błąd: Wystąpił problem podczas resetowania repozytoriów! Proszę zrestartować %s %s i sprawdzić system plików pod kątem błędów przed ponowną próbą wykonania tego polecenia."
 
-msgid "Error: Unable to check existing mounts so the HDD replacement has not be changed!"
+msgid "Error: Unable to check existing mounts so the HDD replacement has not been changed!"
 msgstr "Błąd: nie można sprawdzić istniejących punktów montowania, więc zamiennik HDD nie został zmieniony!"
 
 msgid "Error: Unable to create the additional STARTUP files!"
@@ -8122,7 +8200,7 @@ msgstr "Błąd: nie można utworzyć nowych plików STARTUP producenta!"
 msgid "Error: Unable to create the required directories on the target device (e.g. USB stick or hard disk)! Please verify device and try again."
 msgstr "Błąd: Nie udało się utworzyć wymaganych katalogów na dysku (np. USB lub dysk twardy)! Sprawdź dysk i spróbuj ponownie."
 
-msgid "Error: Unable to read the UUID of the new MultiBoot partition so the STARTUP files has not been changed!"
+msgid "Error: Unable to read the UUID of the new MultiBoot partition so the STARTUP files have not been changed!"
 msgstr "Błąd: nie można odczytać UUID nowej partycji MultiBoot, więc pliki STARTUP nie zostały zmienione!"
 
 #, python-format
@@ -8991,6 +9069,12 @@ msgstr "Sortowanie folderów"
 msgid "Folders"
 msgstr "Foldery"
 
+msgid "Folders and bookmarks"
+msgstr ""
+
+msgid "Folders and collections"
+msgstr ""
+
 msgid "Folders first"
 msgstr "Najpierw foldery"
 
@@ -9229,11 +9313,11 @@ msgstr "ZIELONY"
 msgid "GREEN (Long press)"
 msgstr "ZIELONY (długie naciśnięcie)"
 
-msgid "GStreamer debug log category *"
-msgstr "Kategoria dziennika debugowania GStreamer *"
+msgid "GStreamer debug log category"
+msgstr "Kategoria dziennika debugowania GStreamer"
 
-msgid "GStreamer debug log level *"
-msgstr "Poziom logów debugowania GStreamer *"
+msgid "GStreamer debug log level"
+msgstr "Poziom logów debugowania GStreamer"
 
 msgid "GUI Skin"
 msgstr "Skórka GUI"
@@ -10117,10 +10201,10 @@ msgstr "Czas bezczynności: "
 msgid "Ido"
 msgstr "Ido"
 
-msgid "If 'never', will force restart despite that after 100 crashes."
+msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
 msgstr "Przy wartości ‘Nigdy’ restart i tak zostanie wymuszony po 100 awariach."
 
-msgid "If 'never', will write crash log despite that for the first crash."
+msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
 msgstr "Przy wartości ‘Nigdy’ log awarii i tak zostanie zapisany przy pierwszej awarii."
 
 msgid "If EPG available"
@@ -10150,7 +10234,7 @@ msgstr "Jeśli jest włączona, używanie okna czasowego do wykrywania wybudzeni
 msgid "If enabled, the new GStreamer playback engine will be used."
 msgstr "Jeśli włączone, nowy silnik odtwarzania GStreamer zostanie wykorzystany."
 
-msgid "If logs are using the set maximum space used the eldest will be deleted."
+msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
 msgstr "Jeśli zostanie przekroczona przestrzeń maksymalna, najstarsze zostaną usunięte."
 
 msgid "If the Deep Standby workaround is enabled wait until the system time is synchronized. Depending on the requirement the device wake up will continuing after a maximum of 2 minutes."
@@ -10338,8 +10422,8 @@ msgstr "Dołącz EIT w strumieniach http"
 msgid "Include EPG data"
 msgstr "Dołącz dane EPG"
 
-msgid "Include MultiBoot data *"
-msgstr "Dołącz dane MultiBoot *"
+msgid "Include MultiBoot data"
+msgstr "Dołącz dane MultiBoot"
 
 msgid "Include SDT and BAT in http streams"
 msgstr "Uwzględnij SDT, BAT w strumieniach http"
@@ -10353,10 +10437,10 @@ msgstr "Dołącz dane mapy działań"
 msgid "Include bouquet DB data"
 msgstr "Dołącz dane DB list kanałów"
 
-msgid "Include international data *"
-msgstr "Dołącz dane międzynarodowe *"
+msgid "Include international data"
+msgstr "Dołącz dane międzynarodowe"
 
-msgid "Include keyboard data"
+msgid "Include keyboard key map data"
 msgstr "Dołącz dane klawiatury"
 
 msgid "Include network data"
@@ -11307,8 +11391,8 @@ msgstr "Ogranicz skanowanie DAB+ USB do bloków częstotliwości zdefiniowanych 
 msgid "Limit character set for recording filenames"
 msgstr "Limit znaków w nazwie nagrania"
 
-msgid "Limit debug log size (MB)"
-msgstr "Ogranicz rozmiar logu debugowania (MB)"
+msgid "Log file size limit"
+msgstr "Ogranicz rozmiar logu debugowania"
 
 msgid "Limit east"
 msgstr "Limit wschodni"
@@ -11381,8 +11465,8 @@ msgstr "Lista urządzeń pamięci masowej"
 msgid "List of storage devices"
 msgstr "Lista urządzeń pamięci masowej"
 
-msgid "List or grid style"
-msgstr "Styl listy lub siatki"
+msgid "List or grid style for this list"
+msgstr ""
 
 msgid "List style"
 msgstr "Styl listy"
@@ -11562,10 +11646,10 @@ msgstr "Logo"
 msgid "Logs Settings"
 msgstr "Ustawienia logów"
 
-msgid "Logs location"
+msgid "Log file location"
 msgstr "Lokalizacja logów"
 
-msgid "Logs older then the set no of days will be deleted."
+msgid "Log files older than the retention period will be deleted."
 msgstr "Logi starsze niż dzień zostaną usunięte."
 
 msgid "Long <</>>"
@@ -11694,8 +11778,14 @@ msgid "Maintain your multi boot device."
 msgstr "Konserwacja urządzenia multiboot."
 
 #, python-format
-msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
-msgstr "Zakończono skanowanie konserwacyjne. Znalezione pozycje: %d. Przejrzyj je w opcji Konserwacja filmów w menu kontekstowym."
+msgid "Maintenance scan finished: %d candidate. Review it from Movie maintenance in the context menu."
+msgid_plural "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Maintenance scan finished: no candidates found."
+msgstr ""
 
 msgid "Make"
 msgstr "Utwórz"
@@ -11758,10 +11848,12 @@ msgstr "Zarządzanie i przeglądanie katalogów i plików."
 msgid "Manage network mounts"
 msgstr "Zarządzaj montowaniem sieciowym"
 
+#. TRANSLATORS: %s is the package type, for example "plugin".
 #, python-format
 msgid "Manage the highlighted %s"
 msgstr "Zarządzaj podświetlonym %s"
 
+#. TRANSLATORS: %s is the singular and the second %s the plural of the package type, for example "plugin" and "plugins".
 #, python-format
 msgid "Manage the highlighted %s / list of %s"
 msgstr "Zarządzaj podświetlonym %s / listą %s"
@@ -11832,20 +11924,17 @@ msgstr "Zaznacz / odznacz film"
 msgid "Mark As Dedicated 3D Service"
 msgstr "Oznacz jako kanał 3D"
 
-msgid "Mark as unwatched"
-msgstr "Oznacz jako nieobejrzane"
+msgid "Mark as unwatched and reset position"
+msgstr ""
 
 msgid "Mark as watched"
 msgstr "Oznacz jako obejrzane"
 
+msgid "Mark movie"
+msgstr ""
+
 msgid "Mark new recordings"
 msgstr "Oznaczaj nowe nagrania"
-
-msgid "Mark selected movies as unwatched"
-msgstr "Oznacz zaznaczone filmy jako nieobejrzane"
-
-msgid "Mark selected movies as watched"
-msgstr "Oznacz zaznaczone filmy jako obejrzane"
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
 msgstr "Oznacza nieobejrzane nagrania z ostatnich 24 godzin lub od poprzedniej wizyty. Powrót z odtwarzania nie rozpoczyna nowej wizyty."
@@ -11899,14 +11988,14 @@ msgstr "Maksymalna częstotliwość procesora"
 msgid "Maximum minutes to jump %d!"
 msgstr "Maksymalna liczba minut możliwa do przeskoczenia %d!"
 
-msgid "Maximum no of days"
+msgid "Log file retention"
 msgstr "Maksymalna liczba dni"
 
 msgid "Maximum number of days in EPG"
 msgstr "Maksymalna liczba dni w EPG"
 
-msgid "Maximum space used (MB)"
-msgstr "Maksymalna ilość wykorzystanego miejsca (MB)"
+msgid "Log file quota"
+msgstr "Maksymalna ilość wykorzystanego miejsca"
 
 msgid "Mayotte"
 msgstr "Majotta"
@@ -12262,12 +12351,18 @@ msgid "Move"
 msgstr "Przenieś"
 
 #, python-format
-msgid "Move %d selected movies and their companion files to the trashcan?"
-msgstr "Przenieść do kosza zaznaczone filmy (%d) wraz z ich plikami towarzyszącymi?"
+msgid "Move %d selected movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "Move %d selected watched movies and their companion files to the trashcan?"
-msgstr "Przenieść do kosza zaznaczone obejrzane filmy (%d) wraz z ich plikami towarzyszącymi?"
+msgid "Move %d selected watched movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected watched movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "Move '%s' and its companion files to the trashcan?"
@@ -12502,6 +12597,9 @@ msgstr "Przejdź do poprzedniego elementu"
 msgid "Move to the previous item in list"
 msgstr "Przejdź do poprzedniej pozycji na liście"
 
+msgid "Move to trashcan"
+msgstr ""
+
 msgid "Move up"
 msgstr "Przenieś w górę"
 
@@ -12577,6 +12675,12 @@ msgstr "Lista nagrań"
 msgid "Movie Selection Actions"
 msgstr "Akcje listy nagrań"
 
+msgid "Movie Selection Context Menu Actions"
+msgstr ""
+
+msgid "Movie Selection Context Menu Navigation Actions"
+msgstr ""
+
 msgid "Movie Selection Settings"
 msgstr "Ustawienia listy nagrań"
 
@@ -12618,9 +12722,6 @@ msgstr "Biblioteka filmów"
 
 msgid "Movie maintenance"
 msgstr "Konserwacja filmów"
-
-msgid "Movie play queue"
-msgstr "Kolejka odtwarzania filmów"
 
 msgid "Movie playback may not use an invalid/inappropriate directory."
 msgstr "Do odtwarzania nagrań nie można używać nieprawidłowego lub niewłaściwego katalogu."
@@ -12838,7 +12939,7 @@ msgstr "Muzyka narodowa"
 msgid "Native"
 msgstr "Natywna"
 
-msgid "Native name (Ascdending)"
+msgid "Native name (Ascending)"
 msgstr "Nazwa natywna (rosnąco)"
 
 msgid "Native name (Descending)"
@@ -13047,7 +13148,7 @@ msgstr "Test sieci..."
 msgid "Network-ID"
 msgstr "ID sieci"
 
-msgid "Neutrino  (keymap.ntr)"
+msgid "Neutrino (keymap.ntr)"
 msgstr "Neutrino  (keymap.ntr)"
 
 msgid "Never"
@@ -13229,9 +13330,9 @@ msgid "No Name"
 msgstr "Bez nazwy"
 
 msgid ""
-"No Settings loaded !!\n"
+"No settings loaded!\n"
 "\n"
-"Please install first a settinglist"
+"Please install a settings list first."
 msgstr ""
 "Brak załadowanych ustawień.\n"
 "\n"
@@ -13904,7 +14005,7 @@ msgstr "Tylko w trybie czuwania"
 msgid "Only include recordings made during this period."
 msgstr "Uwzględnia tylko nagrania wykonane w tym okresie."
 
-msgid "Only log debug information of GStreamer category. * means all categories."
+msgid "Select the GStreamer categories to be logged."
 msgstr "Tylko informacje dziennika debugowania kategorii GStreamer. * oznacza wszystkie kategorie."
 
 msgid "Only move the dish quickly after this hour."
@@ -14116,6 +14217,9 @@ msgstr "Otwórz Informacje o systemie"
 
 msgid "Open the Mount Context Menu"
 msgstr "Otwórz menu kontekstowe montowania"
+
+msgid "Open the Movie Selection Settings screen"
+msgstr ""
 
 msgid "Open the Network Adapter Settings for the selected item"
 msgstr "Otwórz ustawienia adaptera sieciowego dla wybranego elementu"
@@ -14424,9 +14528,13 @@ msgstr "Pakiety"
 msgid "Packages and associated locales"
 msgstr "Pakiety i powiązane ustawienia regionalne"
 
+#. TRANSLATORS: %(page)d is the page number and %(count)d the number of entries on this page.
 #, python-format
-msgid "Page %(page)d · %(count)d entries"
-msgstr "Strona %(page)d · pozycje: %(count)d"
+msgid "Page %(page)d · %(count)d entry"
+msgid_plural "Page %(page)d · %(count)d entries"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Page down"
 msgstr "Strona w dół"
@@ -14561,7 +14669,7 @@ msgstr "Zatrzymaj/Kontynuuj odtwarzanie"
 msgid "Pausing"
 msgstr "Pauzowanie"
 
-msgid "Peak load (max queued requests per workerthread)"
+msgid "Peak load (max queued requests per worker thread)"
 msgstr "Szczytowe obciążenia"
 
 msgid "Percentage"
@@ -14595,12 +14703,18 @@ msgid "Period and space '. '"
 msgstr "Kropka i spacja '. '"
 
 #, python-format
-msgid "Permanently delete %d selected movies and their companion files?"
-msgstr "Trwale usunąć zaznaczone filmy (%d) wraz z ich plikami towarzyszącymi?"
+msgid "Permanently delete %d selected movie and its companion files?"
+msgid_plural "Permanently delete %d selected movies and their companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "Permanently delete %d selected orphaned companion files?"
-msgstr "Trwale usunąć zaznaczone osierocone pliki towarzyszące (%d)?"
+msgid "Permanently delete %d selected orphaned companion file?"
+msgid_plural "Permanently delete %d selected orphaned companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "Permanently delete '%s' and its companion files?"
@@ -14842,8 +14956,11 @@ msgid "Play queue cleared"
 msgstr "Wyczyszczono kolejkę odtwarzania"
 
 #, python-format
-msgid "Play queue: %d movies (maximum 1024)"
-msgstr "Kolejka odtwarzania: filmy: %d (maksymalnie 1024)"
+msgid "Play queue: %d movie (maximum 1024)"
+msgid_plural "Play queue: %d movies (maximum 1024)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Play selected movies"
 msgstr "Odtwórz zaznaczone filmy"
@@ -14880,6 +14997,9 @@ msgstr "Czas odtwarzania:"
 
 msgid "Playback changed. Select the movie again before deleting it."
 msgstr "Odtwarzanie zostało zmienione. Wybierz film ponownie przed jego usunięciem."
+
+msgid "Playback status and markers"
+msgstr ""
 
 msgid "Playback, Recording & Time Shift"
 msgstr "Nagrywanie i timeshift"
@@ -15526,8 +15646,8 @@ msgstr "Menu podglądu"
 msgid "Preview offset (seconds)"
 msgstr "Przesunięcie podglądu (sekundy)"
 
-msgid "Preview series filenames from the movie database"
-msgstr "Podgląd nazw plików seriali z bazy danych filmów"
+msgid "Preview series filenames"
+msgstr ""
 
 msgid "Preview starting point"
 msgstr "Punkt początkowy podglądu"
@@ -15609,8 +15729,11 @@ msgid "Processing"
 msgstr "Przetwarzanie"
 
 #, python-format
-msgid "Processing %d movies in the background"
-msgstr "Przetwarzanie filmów w tle (%d)"
+msgid "Processing %d movie in the background"
+msgid_plural "Processing %d movies in the background"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Processor information"
 msgstr "Informacje o procesorze"
@@ -15986,6 +16109,7 @@ msgstr "Ocena określona przez nadawcę - %d"
 msgid "Rating undefined"
 msgstr "Ocena nieokreślona"
 
+#. TRANSLATORS: %s is the rating from the movie database, for example 7.5.
 #, python-format
 msgid "Rating: %s"
 msgstr "Ocena: %s"
@@ -16562,8 +16686,8 @@ msgstr "Usuń wszystkie dane timera"
 msgid "Remove all user interface data"
 msgstr "Usuń wszystkie dane interfejsu użytkownika"
 
-msgid "Remove chapter markers (keep cuts and resume position)"
-msgstr "Usuń znaczniki rozdziałów (zachowaj cięcia i pozycję wznowienia)"
+msgid "Remove chapter markers"
+msgstr ""
 
 msgid "Remove completed timers after"
 msgstr "Usuń wykonane timery po 'x' dniach"
@@ -16629,8 +16753,11 @@ msgid "Rename"
 msgstr "Zmień nazwę"
 
 #, python-format
-msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr "Zmienić nazwy filmów (%(count)d) wraz z ich plikami towarzyszącymi? Pominięto niezmienione lub niekompletne pozycje: %(skipped)d."
+msgid "Rename %d movie with its companion files?"
+msgid_plural "Rename %d movies with their companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Rename Directory"
 msgstr "Zmień nazwę katalogu"
@@ -16649,6 +16776,9 @@ msgstr "Zmień nazwę katalogu/pliku"
 
 msgid "Rename failed!"
 msgstr "Zmiana nazwy nie powiodła się!"
+
+msgid "Rename folder"
+msgstr ""
 
 msgid "Rename movie file and companion files"
 msgstr "Zmień nazwę pliku filmu i plików towarzyszących"
@@ -16847,9 +16977,6 @@ msgstr "Zresetuj konfigurację sieci"
 msgid "Reset persistent PIN code"
 msgstr "Zresetuj stały kod PIN"
 
-msgid "Reset playback position"
-msgstr "Resetuj pozycję startu odtwarzania"
-
 msgid "Reset sort order"
 msgstr "Zresetuj kolejność sortowania"
 
@@ -16911,7 +17038,7 @@ msgstr "Wymagane ponowne uruchomienie. Naciśnij OK, aby ponownie uruchomić"
 msgid "Restart network and remount connections"
 msgstr "Uruchom ponownie sieć i zamontuj dyski sieciowe"
 
-msgid "Restart network to with current setup"
+msgid "Restart network with current setup"
 msgstr "Uruchom ponownie sieć z obecną konfiguracją"
 
 msgid "Restart test"
@@ -17240,6 +17367,7 @@ msgstr "Regulacja rozrządu SCR w połączeniu z gniazdem SCR i obsługa kilku u
 msgid "SD"
 msgstr "SD"
 
+#. TRANSLATORS: %s is the slot number, the second %s the optional device name.
 #, python-format
 msgid "SDcard slot %s%s"
 msgstr "SDcard slot %s%s"
@@ -17449,6 +17577,9 @@ msgstr "Zapisz prawy katalog przy wyjściu"
 msgid "Save settings and EPG data."
 msgstr "Zapisz ustawienia i dane EPG."
 
+msgid "Save sorting for this folder"
+msgstr ""
+
 msgid "Save the commands and output to the log file?"
 msgstr "Zapisać polecenia i dane wyjściowe w pliku?"
 
@@ -17523,6 +17654,7 @@ msgstr "Skanowanie"
 msgid "Scan "
 msgstr "Skanowanie "
 
+#. TRANSLATORS: %s is a modulation, for example QAM16.
 #, python-format
 msgid "Scan %s"
 msgstr "Skanowanie %s"
@@ -17668,8 +17800,8 @@ msgstr "Fantastyka naukowa/Fantasy/Horror"
 msgid "Scope"
 msgstr "Zakres"
 
-msgid "Screen layout"
-msgstr "Układ ekranu"
+msgid "Screen layout for this list"
+msgstr ""
 
 msgid "Screen saver mode"
 msgstr "Tryb wygaszacza ekranu"
@@ -17743,6 +17875,7 @@ msgstr "Wyszukiwanie lokalnych obrazów systemu, proszę czekać..."
 msgid "Searching west ..."
 msgstr "Przeszukiwanie zachodu..."
 
+#. TRANSLATORS: %(season)s is the season number and %(episode)s the episode number.
 #, python-format
 msgid "Season %(season)s · Episode %(episode)s"
 msgstr "Sezon %(season)s · Odcinek %(episode)s"
@@ -18345,8 +18478,11 @@ msgid "Select default File Commander directory:"
 msgstr "Wybierz domyślny katalog File Commander:"
 
 #, python-format
-msgid "Select destination for %d movies"
-msgstr "Wybierz miejsce docelowe dla filmów (%d)"
+msgid "Select destination for %d movie"
+msgid_plural "Select destination for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Select destination for:"
 msgstr "Wybierz miejsce docelowe na:"
@@ -19285,7 +19421,7 @@ msgstr "Senegal"
 msgid "Sensibility skips"
 msgstr "Czułość przewijania"
 
-msgid "Seperate titles with a main menu"
+msgid "Separate titles with a main menu"
 msgstr "Oddzielne tytuły z menu głównego"
 
 msgid "Sequence repeat"
@@ -19729,7 +19865,7 @@ msgstr "Ustaw na 'Włączone', aby odszyfrować zakodowane nagrania w kolejce w 
 msgid "Set to 'Yes' to enable sending the same TV commands for Deep Standby as for regular Standby."
 msgstr "Ustaw na 'Tak', aby umożliwić wysyłanie tych samych poleceń telewizora dla trybu wyłączenia, co dla zwykłego trybu czuwania."
 
-msgid "Set to yes for debugging the root cause of a spinner."
+msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
 msgstr "Ustaw na Tak, aby znaleźć przyczynę zawieszania się (kręcącego się spinnera)."
 
 msgid "Set up network"
@@ -19808,7 +19944,7 @@ msgstr "Ustawienia usług sieciowych (Samba, FTP, NFS, itp.)"
 msgid "Setup Plugin Browser"
 msgstr "Konfiguracja przeglądarki wtyczek"
 
-msgid "Setup PluginBrowser. Here you can select which Plugins are showed in the PluginBrowser"
+msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
 msgstr "Skonfiguruj przeglądarkę wtyczek. Tutaj możesz wybrać, które wtyczki mają być wyświetlane w przeglądarce wtyczek"
 
 msgid "Setup Plugins"
@@ -20100,7 +20236,7 @@ msgstr "Pokaż Na żywo w MiniTV"
 msgid "Show Log"
 msgstr "Pokaż Log"
 
-msgid "Show Log Manager in Extension Menu"
+msgid "Show Log Manager in Extensions"
 msgstr "Pokaż log menedżera w menu rozszerzenia"
 
 msgid "Show M2k packages"
@@ -20290,7 +20426,7 @@ msgstr "Pokaż kolumny"
 msgid "Show commit log information"
 msgstr "Pokaż informacje z logów commitów"
 
-msgid "Show crash info on screen and write crash log for x times"
+msgid "Number of crashes to show and log"
 msgstr "Pokazuj informację o awarii na ekranie i zapisuj log awarii x razy"
 
 msgid "Show crypto icons"
@@ -20738,7 +20874,7 @@ msgstr "Showbiz"
 msgid "Showiframe"
 msgstr "Pokaż iframe"
 
-msgid "Shows Plugins Browser. Here you can setup installed Plugin"
+msgid "Shows the Plugin Browser. Here you can set up installed plugins."
 msgstr "Pokazuje przeglądarkę rozszerzeń. Tutaj można skonfigurować zainstalowaną Wtyczkę"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
@@ -20951,6 +21087,7 @@ msgstr "Czas przewijania przyciskiem '%s'"
 msgid "Skip time for '%s'/'%s' buttons"
 msgstr "Czas przewijania przyciskami '%s'/'%s'"
 
+#. TRANSLATORS: Both %s are the number key 1 to 9. "%s0%%" becomes 10% to 90% and "%s%%" adds 1% to 9%.
 #, python-format
 msgid "Skip to %s0%% position (Add %s%% on second press)"
 msgstr "Przejdź do pozycji %s0%% (Dodaj %s%% po drugim naciśnięciu)"
@@ -21065,10 +21202,12 @@ msgstr "Slot %s: %s (Bieżący system)"
 msgid "Slot %s: %s as USB Recovery"
 msgstr "Slot %s: %s USB Recovery"
 
+#. TRANSLATORS: %s is the slot number and the second %s the slot type such as eMMC or USB.
 #, python-format
 msgid "Slot '%s' %s"
 msgstr "Slot '%s' %s"
 
+#. TRANSLATORS: Slot number, slot type, image name and an optional marker for the current image.
 #, python-format
 msgid "Slot '%s' %s: %s%s"
 msgstr "Slot '%s' %s: %s%s"
@@ -21089,7 +21228,7 @@ msgid "Slot count"
 msgstr "Liczba slotów"
 
 #, python-format
-msgid "Slots have been extended by %d..\n"
+msgid "Slots have been extended by %d.\n"
 msgstr "Liczba slotów została zwiększona o %d..\n"
 
 msgid "Slovak"
@@ -21280,7 +21419,7 @@ msgstr "Przepraszamy brak Konfig. MiniDLNA"
 msgid "Sorry feeds are down for maintenance, please try again later."
 msgstr "Przepraszamy, repozytoria są wyłączone z powodu konserwacji, spróbuj ponownie później."
 
-msgid "Sorry it is only possible to record 2 channels at once!"
+msgid "Sorry, it is only possible to record 2 channels at once!"
 msgstr "Przepraszamy, możliwe jest nagrywanie tylko 2 kanałów jednocześnie!"
 
 msgid "Sorry no backups found!"
@@ -22325,6 +22464,9 @@ msgstr "Hasło reklamowe"
 msgid "Tags"
 msgstr "Znaczniki"
 
+msgid "Tags can only be edited for recordings with a .meta file."
+msgstr ""
+
 msgid "Tahitian"
 msgstr "Tahitański"
 
@@ -22462,9 +22604,6 @@ msgstr "Tymczasowo zamontuj jako %s"
 msgid "Temporary directory"
 msgstr "Katalog tymczasowy"
 
-msgid "Temporary layout and sorting"
-msgstr "Tymczasowy układ i sortowanie"
-
 msgid "Tennis"
 msgstr "Tenis"
 
@@ -22547,7 +22686,7 @@ msgid "The %s %s stores the EPG data every selected number of hours."
 msgstr "%s %s zapisuje dane EPG co wybraną liczbę godzin."
 
 #, python-format
-msgid "The %s %s will reboot within 1 seconds."
+msgid "The %s %s will reboot within 1 second."
 msgstr "%s %s zostanie uruchomiony ponownie w ciągu 1 sekundy."
 
 #, python-format
@@ -22859,6 +22998,7 @@ msgstr "Film jest obecnie nagrywany."
 msgid "The movie or its playback position changed since the maintenance scan. Scan again."
 msgstr "Film lub jego pozycja odtwarzania zmieniły się od czasu skanowania konserwacyjnego. Przeprowadź skanowanie ponownie."
 
+#. TRANSLATORS: %s is a comma separated list of file paths.
 #, python-format
 msgid "The operation failed. Some files remain at the destination: %s"
 msgstr "Operacja nie powiodła się. Niektóre pliki pozostały w miejscu docelowym: %s"
@@ -22890,6 +23030,10 @@ msgstr "Urządzenie do przechowywania pikon jest tylko do odczytu lub nie ma na 
 
 msgid "The play queue is empty"
 msgstr "Kolejka odtwarzania jest pusta"
+
+#, python-format
+msgid "The playlist '%s' already exists. Do you want to replace it?"
+msgstr ""
 
 msgid "The playlist contains too many movies."
 msgstr "Lista odtwarzania zawiera zbyt wiele filmów."
@@ -22969,8 +23113,15 @@ msgstr "Wybrane urządzenie nie jest obsługiwanym wymiennym urządzeniem blokow
 msgid "The selected device is too small. At least 3 GB is required."
 msgstr "Wybrane urządzenie jest za małe. Wymagane są co najmniej 3 GB."
 
+#. TRANSLATORS: %(count)d is the number of movies being recorded and %(total)d the number of selected movies.
+msgid "The selected movie is being recorded."
+msgstr ""
+
 msgid "The selected storage device is no longer available."
 msgstr "Wybrane urządzenie pamięci masowej nie jest już dostępne."
+
+msgid "The selection has changed. Please open the menu again."
+msgstr ""
 
 msgid "The service list is reloaded."
 msgstr "Lista kanałów została przeładowana."
@@ -23337,7 +23488,7 @@ msgstr "Opcja ta konfiguruje ogólne opóźnienie dźwięku w ścieżkach dźwi�
 msgid "This option set the level of suppression of mosquito noise (Mosquito Noise is random aliasing as a result of strong compression). Obviously this goes at the cost of picture details."
 msgstr "Ta opcja ustawia poziom tłumienia szumów (Szumy są losowo wygładzane w wyniku silnej kompresji). Oczywiście odbywa się to kosztem szczegółów obrazu."
 
-msgid "This option sets  the picture contrast."
+msgid "This option sets the picture contrast."
 msgstr "Ta opcja ustawia kontrast obrazu."
 
 msgid "This option sets the picture brightness."
@@ -23379,7 +23530,7 @@ msgstr "Ta pozycja nie jest lokalnym plikiem filmu."
 msgid "This service is protected by a parental control PIN!"
 msgstr "Ten kanał jest chroniony kodem PIN!"
 
-msgid "This sets the prefix for each line in the debug log. The 'Boot time' is the number of seconds since your %s %s was last booted."
+msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
 msgstr "Ustawia prefiks dla każdej linii w dzienniku debugowania. Czas uruchamiania to liczba sekund od ostatniego uruchomienia %s %s."
 
 msgid "This setting allows the tuner configuration to be a duplication of another configured tuner."
@@ -23943,7 +24094,7 @@ msgstr "Spróbuj odnaleźć używane transpondery w sieci kablowej... Proszę cz
 msgid "Try to find used transponders in terrestrial network.. please wait..."
 msgstr "Spróbuj odnaleźć używane transpondery w sieci kablowej... Proszę czekaj..."
 
-msgid "Try to prevent reboots for software errors and maintain of the availability for the receiver."
+msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
 msgstr "Próbuje zapobiegać restartom przy błędach oprogramowania i utrzymać działanie odbiornika."
 
 msgid "Try to send repeated commands if not all commands were executed (e.g. TV wake up, but not switched to correct input)."
@@ -24171,7 +24322,7 @@ msgstr "Tryb przycisków GÓRA/DÓŁ"
 msgid "UP/DOWN buttons also for 'all up/down'"
 msgstr "Przyciski Góra/Dół również dla 'wszystkich góra/dół'"
 
-msgid "UP80  (keymap.u80)"
+msgid "UP80 (keymap.u80)"
 msgstr "UP80  (keymap.u80)"
 
 msgid "URL"
@@ -24457,6 +24608,9 @@ msgstr "Bez ograniczeń"
 msgid "Unmark As Dedicated 3D Service"
 msgstr "Odznacz jako kanał 3D"
 
+msgid "Unmark movie"
+msgstr ""
+
 msgid "Unmount"
 msgstr "Odmontowanie"
 
@@ -24530,14 +24684,14 @@ msgstr "Aktualizacja nieudana!"
 msgid "Update finished!"
 msgstr "Aktualizacja zakończona!"
 
-msgid "Update folder movie counts and sizes"
-msgstr "Zaktualizuj liczbę filmów i rozmiary folderów"
+msgid "Update folder statistics"
+msgstr ""
+
+msgid "Update latest recordings"
+msgstr ""
 
 msgid "Update movie folder snapshot"
 msgstr "Zaktualizuj migawkę folderów filmów"
-
-msgid "Update movie folder snapshot / latest recordings"
-msgstr "Zaktualizuj migawkę folderów filmów / najnowsze nagrania"
 
 msgid "Update outdated bouquet entries"
 msgstr "Aktualizuj nieaktualne pozycje na listach"
@@ -24947,7 +25101,7 @@ msgstr "Używany:"
 msgid "Used: %s"
 msgstr "Zajęte: %s"
 
-msgid "User  (keymap.usr)"
+msgid "User (keymap.usr)"
 msgstr "Użytkownika(keymap.usr)"
 
 msgid "User - Bouquets"
@@ -25195,6 +25349,7 @@ msgstr "Obcinanie wideo"
 msgid "Video clipping setup"
 msgstr "Ustawienia przycinania wideo"
 
+#. TRANSLATORS: Width x height, "i" or "p" for interlaced or progressive and the frame rate.
 #, python-format
 msgid "Video content: %ix%i%s %iHz"
 msgstr "Materiały wideo: %ix%i%s %iHz"
@@ -26299,7 +26454,7 @@ msgstr ""
 msgid "Your current collection will get lost!"
 msgstr "Twoja obecna kolekcja została utracona!"
 
-msgid "Your email address is used to login to IceTV services."
+msgid "Your email address is used to log in to IceTV services."
 msgstr "Adres e-mail służy do logowania się do usług IceTV."
 
 msgid "Your existing IceTV password."
@@ -26604,6 +26759,7 @@ msgstr "Wyłączony"
 msgid "eMMC"
 msgstr "eMMC"
 
+#. TRANSLATORS: %s is the slot number, the second %s the optional device name.
 #, python-format
 msgid "eMMC slot %s%s"
 msgstr "eMMC slot %s%s"
@@ -27087,6 +27243,105 @@ msgstr "tak (zachować repo)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "Page %(page)d · %(count)d entries"
+#~ msgstr "Strona %(page)d · pozycje: %(count)d"
+
+#, python-format
+#~ msgid "%d movies"
+#~ msgstr "%d filmów"
+
+#, python-format
+#~ msgid "%d of %d selected movies are being recorded."
+#~ msgstr "Zaznaczone filmy w trakcie nagrywania: %d z %d."
+
+#, python-format
+#~ msgid "Apply '%(action)s' to %(count)d selected movies?"
+#~ msgstr "Zastosować '%(action)s' do %(count)d wybranych filmów?"
+
+#~ msgid "Chapter markers and playback position"
+#~ msgstr "Znaczniki rozdziałów i pozycja odtwarzania"
+
+#, python-format
+#~ msgid "Completed: %(done)d of %(total)d movies"
+#~ msgstr "Ukończono: %(done)d z %(total)d filmów"
+
+#, python-format
+#~ msgid "Edit play queue (%d movies)"
+#~ msgstr "Edytuj kolejkę odtwarzania (filmy: %d)"
+
+#~ msgid "List or grid style"
+#~ msgstr "Styl listy lub siatki"
+
+#, python-format
+#~ msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+#~ msgstr "Zakończono skanowanie konserwacyjne. Znalezione pozycje: %d. Przejrzyj je w opcji Konserwacja filmów w menu kontekstowym."
+
+#~ msgid "Mark as unwatched"
+#~ msgstr "Oznacz jako nieobejrzane"
+
+#~ msgid "Mark selected movies as unwatched"
+#~ msgstr "Oznacz zaznaczone filmy jako nieobejrzane"
+
+#~ msgid "Mark selected movies as watched"
+#~ msgstr "Oznacz zaznaczone filmy jako obejrzane"
+
+#, python-format
+#~ msgid "Move %d selected movies and their companion files to the trashcan?"
+#~ msgstr "Przenieść do kosza zaznaczone filmy (%d) wraz z ich plikami towarzyszącymi?"
+
+#, python-format
+#~ msgid "Move %d selected watched movies and their companion files to the trashcan?"
+#~ msgstr "Przenieść do kosza zaznaczone obejrzane filmy (%d) wraz z ich plikami towarzyszącymi?"
+
+#~ msgid "Movie play queue"
+#~ msgstr "Kolejka odtwarzania filmów"
+
+#, python-format
+#~ msgid "Permanently delete %d selected movies and their companion files?"
+#~ msgstr "Trwale usunąć zaznaczone filmy (%d) wraz z ich plikami towarzyszącymi?"
+
+#, python-format
+#~ msgid "Permanently delete %d selected orphaned companion files?"
+#~ msgstr "Trwale usunąć zaznaczone osierocone pliki towarzyszące (%d)?"
+
+#, python-format
+#~ msgid "Play queue: %d movies (maximum 1024)"
+#~ msgstr "Kolejka odtwarzania: filmy: %d (maksymalnie 1024)"
+
+#~ msgid "Preview series filenames from the movie database"
+#~ msgstr "Podgląd nazw plików seriali z bazy danych filmów"
+
+#, python-format
+#~ msgid "Processing %d movies in the background"
+#~ msgstr "Przetwarzanie filmów w tle (%d)"
+
+#~ msgid "Remove chapter markers (keep cuts and resume position)"
+#~ msgstr "Usuń znaczniki rozdziałów (zachowaj cięcia i pozycję wznowienia)"
+
+#, python-format
+#~ msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
+#~ msgstr "Zmienić nazwy filmów (%(count)d) wraz z ich plikami towarzyszącymi? Pominięto niezmienione lub niekompletne pozycje: %(skipped)d."
+
+#~ msgid "Reset playback position"
+#~ msgstr "Resetuj pozycję startu odtwarzania"
+
+#~ msgid "Screen layout"
+#~ msgstr "Układ ekranu"
+
+#, python-format
+#~ msgid "Select destination for %d movies"
+#~ msgstr "Wybierz miejsce docelowe dla filmów (%d)"
+
+#~ msgid "Temporary layout and sorting"
+#~ msgstr "Tymczasowy układ i sortowanie"
+
+#~ msgid "Update folder movie counts and sizes"
+#~ msgstr "Zaktualizuj liczbę filmów i rozmiary folderów"
+
+#~ msgid "Update movie folder snapshot / latest recordings"
+#~ msgstr "Zaktualizuj migawkę folderów filmów / najnowsze nagrania"
 
 #, python-format
 #~ msgid "%d movies selected"

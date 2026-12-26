@@ -1,8 +1,8 @@
 from datetime import datetime, timezone
-from errno import EEXIST, EINVAL, ENOTSUP, EXDEV
+from errno import EACCES, EEXIST, EINVAL, ENOTSUP, EROFS, EXDEV
 from json import dumps, loads
 from os import O_RDONLY, close, fsync, link, listdir, name as osName, open as openDescriptor, replace, stat, unlink
-from os.path import basename, dirname, isdir, isfile, islink, join, lexists, normpath, splitext
+from os.path import basename, dirname, getmtime, isdir, isfile, islink, join, lexists, normpath, splitext
 from re import fullmatch
 from shutil import copystat
 from struct import Struct
@@ -112,15 +112,37 @@ def writeMovieText(path, text):
 
 
 class MovieCutList:
+	MAX_SIZE = 4 * 1024 * 1024
+
+	@staticmethod
+	def readPlaybackInfo(path):
+		position = length = None
+		remaining = MovieCutList.MAX_SIZE
+		record = MovieFileBundle.CUTS
+		try:
+			with open(f"{path}.cuts", "rb") as stream:
+				while data := stream.read(4096 * record.size):
+					remaining -= len(data)
+					if remaining < 0 or len(data) % record.size:
+						return None, None
+					for value, kind in record.iter_unpack(data):
+						if kind == 3:
+							position = value
+						elif kind == 5:
+							length = value
+		except OSError:
+			return None, None
+		return position, length
+
 	@staticmethod
 	def update(path, action="status", position=None):
 		cutsPath = f"{path}.cuts"
 		try:
 			with open(cutsPath, "rb") as stream:
-				data = stream.read(4 * 1024 * 1024 + 1)
+				data = stream.read(MovieCutList.MAX_SIZE + 1)
 		except FileNotFoundError:
 			data = b""
-		if len(data) > 4 * 1024 * 1024 or len(data) % MovieFileBundle.CUTS.size:
+		if len(data) > MovieCutList.MAX_SIZE or len(data) % MovieFileBundle.CUTS.size:
 			raise ValueError(_("The cut list is damaged; it was left unchanged."))
 		entries = list(MovieFileBundle.CUTS.iter_unpack(data))
 		lastPosition = next((x[0] for x in reversed(entries) if x[1] == 3), None)
@@ -145,20 +167,30 @@ class MovieCutList:
 					length = position
 		else:
 			raise ValueError("Unknown cut list operation")
+		newData = b"".join(MovieFileBundle.CUTS.pack(*x) for x in sorted(entries))
+		if newData != data:  # Unchanged cut lists need no write access.
+			MovieCutList.write(cutsPath, newData)
+		return {"position": position, "length": length}
+
+	@staticmethod
+	def write(cutsPath, data):
 		temporary = f"{cutsPath}.{uuid4().hex}.tmp"
 		try:
 			with open(temporary, "xb") as stream:
-				stream.write(b"".join(MovieFileBundle.CUTS.pack(*x) for x in sorted(entries)))
+				stream.write(data)
 				stream.flush()
 				fsync(stream.fileno())
 			if isfile(cutsPath):
 				copystat(cutsPath, temporary)
 			replace(temporary, cutsPath)
 			syncMovieDirectory(cutsPath)
+		except OSError as error:
+			if error.errno in (EACCES, EROFS):
+				raise ValueError(_("Directory '%s' not writable!") % dirname(cutsPath)) from error
+			raise
 		finally:
 			if lexists(temporary):
 				unlink(temporary)
-		return {"position": position, "length": length}
 
 
 def writeMovieStatus(path, position=None):
@@ -173,8 +205,9 @@ def createMovieEit(path, metadata):
 	description = metadata.get("description") or metadata.get("localDescription") or ""
 	if not description:
 		raise ValueError(_("No movie description is available to create an EIT file."))
-	duration = int(metadata.get("duration") or int(metadata.get("runtime") or 0) * 60)
-	start = datetime.fromtimestamp(metadata.get("recordedAt") or 0, timezone.utc)
+	# Files often have no length or creation time before playback, so use the cuts length and file time.
+	duration = int(metadata.get("duration") or int(metadata.get("runtime") or 0) * 60 or readMovieLength(path))
+	start = datetime.fromtimestamp(metadata.get("recordedAt") or int(getmtime(path)), timezone.utc)
 	event = EITFile(eitPath, "und", 0, start, duration, title, metadata.get("tagline") or "", description)
 	created = False
 	try:
@@ -193,20 +226,13 @@ def createMovieEit(path, metadata):
 	return True
 
 
+def readMovieLength(path):
+	length = MovieCutList.readPlaybackInfo(path)[1]
+	return (length or 0) // 90000
+
+
 def readMovieProgress(path, duration=0, resume=None):
-	position = None
-	length = None
-	try:
-		with open(f"{path}.cuts", "rb") as stream:
-			data = stream.read(65536)
-		if len(data) % MovieFileBundle.CUTS.size == 0:
-			for value, kind in MovieFileBundle.CUTS.iter_unpack(data):
-				if kind == 3:
-					position = value
-				elif kind == 5:
-					length = value
-	except OSError:
-		pass
+	position, length = MovieCutList.readPlaybackInfo(path)
 	if resume:
 		position = resume[1] if position is None else position
 		length = length or resume[2]
@@ -419,6 +445,7 @@ class MovieFileTask(PythonTask):
 				except (OSError, ValueError):
 					remaining.append(destination)
 			if remaining:
+				# TRANSLATORS: %s is a comma separated list of file paths.
 				raise OSError(_("The operation failed. Some files remain at the destination: %s") % ", ".join(remaining)) from error
 			raise
 
@@ -474,6 +501,7 @@ class MovieFileTask(PythonTask):
 					unlink(path)
 				syncMovieDirectory(bundle.path)
 			elif action == "status":
+				result["resetResume"] = self.operation.get("position") is None  # The local resume point is cleared even if the cut list can't be written.
 				result.update(writeMovieStatus(bundle.path, self.operation.get("position")))
 			elif action == "markers":
 				result.update(MovieCutList.update(bundle.path, self.operation["mode"]))

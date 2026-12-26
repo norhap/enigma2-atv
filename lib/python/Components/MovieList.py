@@ -146,11 +146,11 @@ def resetMoviePlayState(cutsFileName, ref=None):
 	try:
 		if not cutsFileName.endswith(".cuts"):
 			return
-		writeMovieStatus(cutsFileName[:-5])
-		if ref is not None:
+		if ref is not None:  # Clear the local resume point even if the cut list can't be written.
 			# InfoBarGenerics imports MovieList; resolve this entry point after startup.
 			from Screens.InfoBarGenerics import delResumePoint
 			delResumePoint(ref)
+		writeMovieStatus(cutsFileName[:-5])
 	except (OSError, ValueError) as error:
 		print(f"[MovieList] Unable to reset playback position: {error}")
 
@@ -611,7 +611,7 @@ class MovieList(GUIComponent):
 			if title == TRASHCAN:
 				title = _("Deleted items")
 				kind = _("Trashcan")
-			if "Kind" not in fields:
+			if not fields.intersection(("Kind", "FileInfo")):  # Show the kind only once.
 				date = kind
 		else:
 			recordingTitle = info.item.get("recordingTitle", "") if isinstance(info, MovieListServiceInfo) else info.getName(serviceRef) if info is not None else ""
