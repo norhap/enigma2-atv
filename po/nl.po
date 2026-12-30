@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 18:39+0000\n"
+"POT-Creation-Date: 2026-12-30 14:56+0000\n"
 "PO-Revision-Date: 2026-12-28 17:34+0000\n"
 "Last-Translator: Snoete <snoete@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/nl/>\n"
@@ -334,6 +334,12 @@ msgstr "%d min"
 #, python-format
 msgid "%d min recorded"
 msgstr "%d min. opgenomen"
+
+#, python-format
+msgid "%d missing file was skipped."
+msgid_plural "%d missing files were skipped."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d movie"
@@ -1821,6 +1827,9 @@ msgstr "Geef een nummer aan de fysieke LNB die u configureert. U kunt deze LNB w
 msgid "Allow %s-bit"
 msgstr "%s-Bit toestaan"
 
+msgid "Allow NTLMv1 authentication"
+msgstr ""
+
 msgid "Allow duplicate recordings"
 msgstr "Dubbele opnames toestaan"
 
@@ -2785,14 +2794,11 @@ msgstr "Zwarte lijst"
 msgid "Blank screen"
 msgstr "Zwart beeldscherm"
 
-msgid "Blink the display while recording"
-msgstr "Display tijdens de opname laten knipperen"
-
-msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
-msgstr "Het volledige display aan de voorzijde tijdens opnamen laten knipperen. Uitgezonderd het opnamesymbool en het scheidingsteken van de klok."
-
 msgid "Blink the power LED while recording"
 msgstr "Power-LED knippert tijdens opname"
+
+msgid "Blinking Display"
+msgstr ""
 
 msgid "Blinking REC"
 msgstr "Knipperen REC"
@@ -3515,6 +3521,10 @@ msgstr "Kan de %s limiet niet bepalen ..., annuleren !"
 
 msgid "Cannot find any signal ..., aborting!"
 msgstr "Kan geen signaal vinden..., gestopt!"
+
+#, python-format
+msgid "Cannot open '%s' as UTF-8 text."
+msgstr ""
 
 msgid "Capacity unit range"
 msgstr "Bereik van Capacity Unit"
@@ -6481,6 +6491,12 @@ msgstr "Adapter uitschakelen"
 msgid "Disable Animations"
 msgstr "Animaties uitschakelen"
 
+msgid "Disable Broadcast EIT for This Provider"
+msgstr ""
+
+msgid "Disable Broadcast EIT for This Service"
+msgstr ""
+
 msgid "Disable Chkroot"
 msgstr "Chkroot uitschakelen"
 
@@ -7347,6 +7363,12 @@ msgstr "BT audio inschakelen"
 
 msgid "Enable Bouquet Edit"
 msgstr "Favorietenlijst bewerken activeren"
+
+msgid "Enable Broadcast EIT for This Provider"
+msgstr ""
+
+msgid "Enable Broadcast EIT for This Service"
+msgstr ""
 
 msgid "Enable Chkroot MultiBoot"
 msgstr "Chkroot MultiBoot inschakelen"
@@ -9044,6 +9066,9 @@ msgstr "Eindpositie op de afstandsbediening"
 msgid "Flush Cache and Rescan"
 msgstr "Cache leeg maken en opnieuw scannen"
 
+msgid "Folder locked"
+msgstr ""
+
 msgid "Folder movie counts and sizes updated."
 msgstr "Aantal en grootte van de films in de mappen zijn bijgewerkt."
 
@@ -9052,6 +9077,9 @@ msgstr "Filminformatie voor mappen"
 
 msgid "Folder sorting"
 msgstr "Mapsortering"
+
+msgid "Folder unlocked"
+msgstr ""
 
 msgid "Folders"
 msgstr "Mappen"
@@ -10734,6 +10762,9 @@ msgstr "Ongeldig"
 msgid "Invalid Help Page"
 msgstr "Ongeldige Help pagina"
 
+msgid "Invalid JSON response from WebIF. Status information may be out of date."
+msgstr ""
+
 msgid "Invalid filename."
 msgstr "Ongeldige bestandsnaam."
 
@@ -11475,14 +11506,17 @@ msgstr "Bestand openen"
 msgid "Load EPG Cache"
 msgstr "EPG-Cache laden"
 
-msgid "Load M3U playlist"
-msgstr "M3U-Playlist laden"
-
 msgid "Load play list"
 msgstr "Afspeellijst laden"
 
+msgid "Load playlist"
+msgstr ""
+
 msgid "Load tags from the timer and recordings"
 msgstr "Laad markeringen van Timers en opnames"
+
+msgid "Load the selected playlist or open the selected directory"
+msgstr ""
 
 msgid "Load unlinked user bouquets"
 msgstr "Niet gelinkte favorietenlijsten gebruiken"
@@ -11571,6 +11605,13 @@ msgstr "Locatie informatie"
 #, python-format
 msgid "Location: %s"
 msgstr "Locatie: %s"
+
+msgid "Lock or unlock this folder"
+msgstr ""
+
+#, python-format
+msgid "Lock the folder '%s' and its subfolders? Movies in it can no longer be deleted, moved, renamed or edited."
+msgstr ""
 
 msgid "Lock:"
 msgstr "Lock:"
@@ -13433,6 +13474,9 @@ msgstr "Geen pakketten gevonden."
 msgid "No pictures available"
 msgstr "Geen foto's beschikbaar"
 
+msgid "No playable entries found in this playlist."
+msgstr ""
+
 msgid "No positioner capable frontend found."
 msgstr "Geen geschikte positioner gevonden."
 
@@ -14237,6 +14281,9 @@ msgstr "Open de laatste map, de standaard opslaglocatie voor films, of keer na s
 msgid "Open the multi service EPG view"
 msgstr "Open de Multi-EPG"
 
+msgid "Open the selected bookmark"
+msgstr ""
+
 msgid "Open the single service EPG view"
 msgstr "Toon de Single-EPG"
 
@@ -14881,6 +14928,9 @@ msgstr "Zender zonder Stream Relay afspelen"
 msgid "Play all audio files in the directory"
 msgstr "Alle audiobestanden in de map afspelen"
 
+msgid "Play all in random order"
+msgstr ""
+
 msgid "Play audio in background"
 msgstr "Geluid op de achtergrond afspelen"
 
@@ -14997,6 +15047,9 @@ msgstr "Afspeellijst geladen"
 
 msgid "Playlist saved"
 msgstr "Afspeellijst opgeslagen"
+
+msgid "Playlists"
+msgstr ""
 
 msgid "Playpause"
 msgstr "Speel/pauze"
@@ -19054,6 +19107,9 @@ msgstr "Het aantal zenderregels instellen."
 
 msgid "Select the number of times to retry a task if an error occurs when running the task."
 msgstr "Het aantal herhaalde pogingen voor een taak selecteren wanneer er tijdens het uitvoeren van die taak een fout optreedt."
+
+msgid "Select the playlist to load."
+msgstr ""
 
 msgid "Select the preferred service information to display, in addition to the service number, for the service selection pop up screen."
 msgstr "Selecteer de zenderinformatie, die als naast het zendernummer op het Pop-up scherm voor de zenderkeuze moeten worden getoond."
@@ -23254,6 +23310,9 @@ msgstr "Er zijn geen acties beschikbaar om '%s' te verwerken!"
 msgid "There are no items currently available for this screen."
 msgstr "Er zijn op dit moment geen items beschikbaar voor dit scherm."
 
+msgid "There are no movies to play in this list."
+msgstr ""
+
 msgid "There are no repositories defined so commit logs are unavailable!"
 msgstr "Er zijn geen repositories ingesteld, daarom zijn er geen commit-logs beschikbaar!"
 
@@ -23336,6 +23395,9 @@ msgstr "Deze map is vergrendeld voor wijzigingen aan filmbestanden."
 #, python-format
 msgid "This field allows you to search an additional symbol rate up to %s."
 msgstr "Middels dit veld kunt u zoeken naar een additionele symbol rate tot %s."
+
+msgid "This folder is locked by a parent folder."
+msgstr ""
 
 msgid "This function is not available as processing of large files may take too long to run on this hardware."
 msgstr "Deze functie is niet beschikbaar omdat de verwerking van grote bestanden te lang zou duren op deze hardware."
@@ -24658,6 +24720,10 @@ msgstr "Wanneer geactiveerd dan ziet u de zender als voorbeeld achter de EPG. Al
 msgid "Unlimited"
 msgstr "Onbeperkt"
 
+#, python-format
+msgid "Unlock the folder '%s'?"
+msgstr ""
+
 msgid "Unmark As Dedicated 3D Service"
 msgstr "Déselecteer deze zender als 3D zender"
 
@@ -25014,6 +25080,9 @@ msgstr "De gebruikelijke actie aan het einde van de film gebruiken"
 
 msgid "Use official channel numbering"
 msgstr "Gebruik officiële zendernummers"
+
+msgid "Use one connection for IPTV playback and recording"
+msgstr ""
 
 msgid "Use only DNSSEC servers"
 msgstr "Alleen DNSSEC servers gebruiken"
@@ -25918,6 +25987,9 @@ msgstr "Wanneer ingeschakeld, wordt er een waarschuwing weergegeven wanneer een 
 msgid "When enabled, action map data will be added to the debug log file."
 msgstr "Activeer deze optie om gebruik van de afstandsbediening mee te nemen in het debug log bestand."
 
+msgid "When enabled, allow Samba logins from old devices or Windows systems that still use NTLMv1. Not recommended: NTLMv1 is insecure and can expose your receiver and network to attackers. Only enable this as a last resort if login fails with the correct password."
+msgstr ""
+
 msgid "When enabled, allow Samba network access without a password."
 msgstr "Wanneer ingeschakeld, is netwerktoegang via Samba zonder wachtwoord toegestaan."
 
@@ -26043,6 +26115,9 @@ msgstr "Wanneer ingeschakeld, worden het IP-adres, het subnet mask, de gateway e
 
 msgid "When enabled, opkg package manager output data will be added to the debug log file."
 msgstr "Activeer deze optie om 'opkg' gegevens toe te voegen aan het debug log-bestand."
+
+msgid "When enabled, playback and recording of the same IPTV stream (service type 1) share one connection to the provider. Use this when your provider allows only one connection at a time."
+msgstr ""
 
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
 msgstr "Wanneer dit is ingeschakeld, brengt een druk op 0 je direct naar de ingestelde paniekzender en wordt je Zap geschiedenis gewist."
@@ -27397,6 +27472,15 @@ msgstr "ja (bewaar feeds)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Blink the display while recording"
+#~ msgstr "Display tijdens de opname laten knipperen"
+
+#~ msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+#~ msgstr "Het volledige display aan de voorzijde tijdens opnamen laten knipperen. Uitgezonderd het opnamesymbool en het scheidingsteken van de klok."
+
+#~ msgid "Load M3U playlist"
+#~ msgstr "M3U-Playlist laden"
 
 #~ msgid "Amlogic"
 #~ msgstr "Amlogic"

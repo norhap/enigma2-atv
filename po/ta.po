@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 18:39+0000\n"
+"POT-Creation-Date: 2026-12-30 14:56+0000\n"
 "PO-Revision-Date: 2026-08-17 05:21+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/ta/>\n"
@@ -331,6 +331,12 @@ msgstr "%d மணித்துளி"
 #, python-format
 msgid "%d min recorded"
 msgstr ""
+
+#, python-format
+msgid "%d missing file was skipped."
+msgid_plural "%d missing files were skipped."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d movie"
@@ -1803,6 +1809,9 @@ msgstr "நீங்கள் உள்ளமைக்கும் உடல் 
 msgid "Allow %s-bit"
 msgstr ""
 
+msgid "Allow NTLMv1 authentication"
+msgstr ""
+
 msgid "Allow duplicate recordings"
 msgstr ""
 
@@ -2766,13 +2775,10 @@ msgstr "தடுப்புப்பட்டியல்"
 msgid "Blank screen"
 msgstr "வெற்று திரை"
 
-msgid "Blink the display while recording"
-msgstr ""
-
-msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
-msgstr ""
-
 msgid "Blink the power LED while recording"
+msgstr ""
+
+msgid "Blinking Display"
 msgstr ""
 
 msgid "Blinking REC"
@@ -3496,6 +3502,10 @@ msgstr "%s வரம்பை தீர்மானிக்க முடிய�
 
 msgid "Cannot find any signal ..., aborting!"
 msgstr "எந்த சமிக்ஞையையும் கண்டுபிடிக்க முடியவில்லை ..., கருக்கலைப்பு!"
+
+#, python-format
+msgid "Cannot open '%s' as UTF-8 text."
+msgstr ""
 
 msgid "Capacity unit range"
 msgstr ""
@@ -6334,6 +6344,12 @@ msgstr ""
 msgid "Disable Animations"
 msgstr "அனிமேசன்களை முடக்கு"
 
+msgid "Disable Broadcast EIT for This Provider"
+msgstr ""
+
+msgid "Disable Broadcast EIT for This Service"
+msgstr ""
+
 msgid "Disable Chkroot"
 msgstr "Chkroot ஐ முடக்கு"
 
@@ -7195,6 +7211,12 @@ msgstr "BT ஆடியோவை இயக்கவும்"
 
 msgid "Enable Bouquet Edit"
 msgstr "பூச்செண்டு திருத்தத்தை இயக்கவும்"
+
+msgid "Enable Broadcast EIT for This Provider"
+msgstr ""
+
+msgid "Enable Broadcast EIT for This Service"
+msgstr ""
 
 msgid "Enable Chkroot MultiBoot"
 msgstr "Chkroot மல்டிபூட்டை இயக்கவும்"
@@ -8877,6 +8899,9 @@ msgstr "தொலைதூரத்தில் தட்டையானது"
 msgid "Flush Cache and Rescan"
 msgstr ""
 
+msgid "Folder locked"
+msgstr ""
+
 msgid "Folder movie counts and sizes updated."
 msgstr ""
 
@@ -8884,6 +8909,9 @@ msgid "Folder movie information"
 msgstr ""
 
 msgid "Folder sorting"
+msgstr ""
+
+msgid "Folder unlocked"
 msgstr ""
 
 msgid "Folders"
@@ -10560,6 +10588,9 @@ msgstr "செல்லுபடியாகாத"
 msgid "Invalid Help Page"
 msgstr "தவறான உதவிப் பக்கம்"
 
+msgid "Invalid JSON response from WebIF. Status information may be out of date."
+msgstr ""
+
 msgid "Invalid filename."
 msgstr ""
 
@@ -11301,14 +11332,17 @@ msgstr "சுமை"
 msgid "Load EPG Cache"
 msgstr "ஈபிசி தற்காலிக சேமிப்பை ஏற்றவும்"
 
-msgid "Load M3U playlist"
-msgstr ""
-
 msgid "Load play list"
 msgstr "பிளே பட்டியலை ஏற்றவும்"
 
+msgid "Load playlist"
+msgstr ""
+
 msgid "Load tags from the timer and recordings"
 msgstr "நேரங்குறிகருவி மற்றும் பதிவுகளிலிருந்து குறிச்சொற்களை ஏற்றவும்"
+
+msgid "Load the selected playlist or open the selected directory"
+msgstr ""
 
 msgid "Load unlinked user bouquets"
 msgstr "இணைக்கப்படாத பயனர் பூங்கொத்துகளை ஏற்றவும்"
@@ -11397,6 +11431,13 @@ msgstr "இருப்பிட செய்தி"
 #, python-format
 msgid "Location: %s"
 msgstr "இடம்: %s"
+
+msgid "Lock or unlock this folder"
+msgstr ""
+
+#, python-format
+msgid "Lock the folder '%s' and its subfolders? Movies in it can no longer be deleted, moved, renamed or edited."
+msgstr ""
 
 msgid "Lock:"
 msgstr "பூட்டு:"
@@ -13252,6 +13293,9 @@ msgstr ""
 msgid "No pictures available"
 msgstr "படங்கள் எதுவும் கிடைக்கவில்லை"
 
+msgid "No playable entries found in this playlist."
+msgstr ""
+
 msgid "No positioner capable frontend found."
 msgstr "எந்த நிலைப்படுத்திய திறமையான ஃபிரான்டெண்டும் கிடைக்கவில்லை."
 
@@ -14053,6 +14097,9 @@ msgstr ""
 msgid "Open the multi service EPG view"
 msgstr "பல பணி ஈபிசி பார்வையைத் திறக்கவும்"
 
+msgid "Open the selected bookmark"
+msgstr ""
+
 msgid "Open the single service EPG view"
 msgstr "ஒற்றை பணி EPG பார்வையைத் திறக்கவும்"
 
@@ -14697,6 +14744,9 @@ msgstr "ச்ட்ரீம் ரிலே இல்லாமல் சேவ
 msgid "Play all audio files in the directory"
 msgstr "அனைத்து ஆடியோ கோப்புகளையும் கோப்பகத்தில் இயக்கவும்"
 
+msgid "Play all in random order"
+msgstr ""
+
 msgid "Play audio in background"
 msgstr "பின்னணியில் ஆடியோவை இயக்கவும்"
 
@@ -14812,6 +14862,9 @@ msgid "Playlist loaded"
 msgstr ""
 
 msgid "Playlist saved"
+msgstr ""
+
+msgid "Playlists"
 msgstr ""
 
 msgid "Playpause"
@@ -18854,6 +18907,9 @@ msgstr "காட்டப்பட்ட வரிசைகளின் எண�
 
 msgid "Select the number of times to retry a task if an error occurs when running the task."
 msgstr "பணியை இயக்கும்போது பிழை ஏற்பட்டால், ஒரு பணியை மீண்டும் முயற்சிக்க எத்தனை முறை என்பதைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Select the playlist to load."
+msgstr ""
 
 msgid "Select the preferred service information to display, in addition to the service number, for the service selection pop up screen."
 msgstr "பணி எண்ணுக்கு கூடுதலாக, பணி தேர்வு பாப் அப் திரைக்கு காண்பிக்க விருப்பமான பணி தகவல்களைத் தேர்ந்தெடுக்கவும்."
@@ -23023,6 +23079,9 @@ msgstr "'%s' செயலாக்க எந்த நடவடிக்கை�
 msgid "There are no items currently available for this screen."
 msgstr "இந்த திரைக்கு தற்போது எந்த உருப்படிகளும் கிடைக்கவில்லை."
 
+msgid "There are no movies to play in this list."
+msgstr ""
+
 msgid "There are no repositories defined so commit logs are unavailable!"
 msgstr "களஞ்சியங்கள் எதுவும் வரையறுக்கப்படவில்லை, எனவே பதிவுகள் கிடைக்கவில்லை!"
 
@@ -23098,6 +23157,9 @@ msgstr ""
 #, python-format
 msgid "This field allows you to search an additional symbol rate up to %s."
 msgstr "இந்த புலம் %s வரை கூடுதல் குறியீட்டு விகிதத்தைத் தேட உங்களை அனுமதிக்கிறது."
+
+msgid "This folder is locked by a parent folder."
+msgstr ""
 
 msgid "This function is not available as processing of large files may take too long to run on this hardware."
 msgstr "பெரிய கோப்புகளின் செயலாக்கத்தை இந்த வன்பொருளில் இயக்க அதிக நேரம் ஆகலாம் என்பதால் இந்த செயல்பாடு கிடைக்காது."
@@ -24387,6 +24449,10 @@ msgstr "'முடக்கப்பட்டதாக' அமைக்கப்
 msgid "Unlimited"
 msgstr ""
 
+#, python-format
+msgid "Unlock the folder '%s'?"
+msgstr ""
+
 msgid "Unmark As Dedicated 3D Service"
 msgstr "அர்ப்பணிப்புள்ள 3D சேவையாக குறிக்கப்பட்டுள்ளது"
 
@@ -24743,6 +24809,9 @@ msgstr ""
 
 msgid "Use official channel numbering"
 msgstr "அதிகாரப்பூர்வ சேனல் எண்ணைப் பயன்படுத்தவும்"
+
+msgid "Use one connection for IPTV playback and recording"
+msgstr ""
 
 msgid "Use only DNSSEC servers"
 msgstr "DNSSEC சேவையகங்களை மட்டும் பயன்படுத்தவும்"
@@ -25643,6 +25712,9 @@ msgstr ""
 msgid "When enabled, action map data will be added to the debug log file."
 msgstr "பிழைத்திருத்த பதிவு கோப்பில் செயல் வரைபடம் / ரிமோட் கண்ட்ரோல் மேப்பிங் தரவைச் சேர்க்க இந்த விருப்பத்தை இயக்கவும்."
 
+msgid "When enabled, allow Samba logins from old devices or Windows systems that still use NTLMv1. Not recommended: NTLMv1 is insecure and can expose your receiver and network to attackers. Only enable this as a last resort if login fails with the correct password."
+msgstr ""
+
 msgid "When enabled, allow Samba network access without a password."
 msgstr ""
 
@@ -25765,6 +25837,9 @@ msgstr ""
 
 msgid "When enabled, opkg package manager output data will be added to the debug log file."
 msgstr "பிழைத்திருத்த பதிவு கோப்பில் OPKG வெளியீட்டு தரவைச் சேர்க்க இந்த விருப்பத்தை இயக்கவும்."
+
+msgid "When enabled, playback and recording of the same IPTV stream (service type 1) share one connection to the provider. Use this when your provider allows only one connection at a time."
+msgstr ""
 
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
 msgstr ""

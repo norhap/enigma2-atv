@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 18:39+0000\n"
+"POT-Creation-Date: 2026-12-30 14:56+0000\n"
 "PO-Revision-Date: 2026-08-17 05:12+0000\n"
 "Last-Translator: DrAlves <dralves@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/pt/>\n"
@@ -338,6 +338,12 @@ msgstr "%d min"
 #, python-format
 msgid "%d min recorded"
 msgstr ""
+
+#, python-format
+msgid "%d missing file was skipped."
+msgid_plural "%d missing files were skipped."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d movie"
@@ -1888,6 +1894,9 @@ msgstr "Atribua um número ao LNB físico que está a configurar. Poderá voltar
 msgid "Allow %s-bit"
 msgstr ""
 
+msgid "Allow NTLMv1 authentication"
+msgstr ""
+
 msgid "Allow duplicate recordings"
 msgstr ""
 
@@ -2898,13 +2907,10 @@ msgstr "Lista negra"
 msgid "Blank screen"
 msgstr ""
 
-msgid "Blink the display while recording"
-msgstr ""
-
-msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
-msgstr ""
-
 msgid "Blink the power LED while recording"
+msgstr ""
+
+msgid "Blinking Display"
 msgstr ""
 
 msgid "Blinking REC"
@@ -3634,6 +3640,10 @@ msgstr "Não é possível determinar o limite %s ..., abortando !"
 
 msgid "Cannot find any signal ..., aborting!"
 msgstr "Não foi possível encontrar qualquer sinal..., a cancelar!"
+
+#, python-format
+msgid "Cannot open '%s' as UTF-8 text."
+msgstr ""
 
 msgid "Capacity unit range"
 msgstr ""
@@ -6570,6 +6580,12 @@ msgstr ""
 msgid "Disable Animations"
 msgstr "Desactivar animações"
 
+msgid "Disable Broadcast EIT for This Provider"
+msgstr ""
+
+msgid "Disable Broadcast EIT for This Service"
+msgstr ""
+
 msgid "Disable Chkroot"
 msgstr ""
 
@@ -7465,6 +7481,12 @@ msgstr "Activar áudio BT"
 #
 msgid "Enable Bouquet Edit"
 msgstr "activar a edição dos bouquets"
+
+msgid "Enable Broadcast EIT for This Provider"
+msgstr ""
+
+msgid "Enable Broadcast EIT for This Service"
+msgstr ""
 
 msgid "Enable Chkroot MultiBoot"
 msgstr ""
@@ -9189,6 +9211,9 @@ msgstr "Plano por posição no controlo remoto"
 msgid "Flush Cache and Rescan"
 msgstr ""
 
+msgid "Folder locked"
+msgstr ""
+
 msgid "Folder movie counts and sizes updated."
 msgstr ""
 
@@ -9196,6 +9221,9 @@ msgid "Folder movie information"
 msgstr ""
 
 msgid "Folder sorting"
+msgstr ""
+
+msgid "Folder unlocked"
 msgstr ""
 
 msgid "Folders"
@@ -10950,6 +10978,9 @@ msgstr "Inválido"
 msgid "Invalid Help Page"
 msgstr ""
 
+msgid "Invalid JSON response from WebIF. Status information may be out of date."
+msgstr ""
+
 msgid "Invalid filename."
 msgstr ""
 
@@ -11727,14 +11758,17 @@ msgstr "Carregar"
 msgid "Load EPG Cache"
 msgstr ""
 
-msgid "Load M3U playlist"
-msgstr ""
-
 #
 msgid "Load play list"
 msgstr "Carregar lista"
 
+msgid "Load playlist"
+msgstr ""
+
 msgid "Load tags from the timer and recordings"
+msgstr ""
+
+msgid "Load the selected playlist or open the selected directory"
 msgstr ""
 
 msgid "Load unlinked user bouquets"
@@ -11826,6 +11860,13 @@ msgstr ""
 
 #, python-format
 msgid "Location: %s"
+msgstr ""
+
+msgid "Lock or unlock this folder"
+msgstr ""
+
+#, python-format
+msgid "Lock the folder '%s' and its subfolders? Movies in it can no longer be deleted, moved, renamed or edited."
 msgstr ""
 
 msgid "Lock:"
@@ -13768,6 +13809,9 @@ msgstr ""
 msgid "No pictures available"
 msgstr ""
 
+msgid "No playable entries found in this playlist."
+msgstr ""
+
 #
 msgid "No positioner capable frontend found."
 msgstr "Não encontrou posicionador."
@@ -14606,6 +14650,9 @@ msgstr ""
 msgid "Open the multi service EPG view"
 msgstr ""
 
+msgid "Open the selected bookmark"
+msgstr ""
+
 msgid "Open the single service EPG view"
 msgstr ""
 
@@ -15273,6 +15320,9 @@ msgstr ""
 msgid "Play all audio files in the directory"
 msgstr ""
 
+msgid "Play all in random order"
+msgstr ""
+
 msgid "Play audio in background"
 msgstr "Reproduzir audio em segundo plano"
 
@@ -15393,6 +15443,9 @@ msgid "Playlist loaded"
 msgstr ""
 
 msgid "Playlist saved"
+msgstr ""
+
+msgid "Playlists"
 msgstr ""
 
 msgid "Playpause"
@@ -19605,6 +19658,9 @@ msgid "Select the number of services to be shown in the list."
 msgstr ""
 
 msgid "Select the number of times to retry a task if an error occurs when running the task."
+msgstr ""
+
+msgid "Select the playlist to load."
 msgstr ""
 
 msgid "Select the preferred service information to display, in addition to the service number, for the service selection pop up screen."
@@ -23863,6 +23919,9 @@ msgstr ""
 msgid "There are no items currently available for this screen."
 msgstr ""
 
+msgid "There are no movies to play in this list."
+msgstr ""
+
 msgid "There are no repositories defined so commit logs are unavailable!"
 msgstr ""
 
@@ -23941,6 +24000,9 @@ msgstr ""
 
 #, python-format
 msgid "This field allows you to search an additional symbol rate up to %s."
+msgstr ""
+
+msgid "This folder is locked by a parent folder."
 msgstr ""
 
 msgid "This function is not available as processing of large files may take too long to run on this hardware."
@@ -25291,6 +25353,10 @@ msgstr ""
 msgid "Unlimited"
 msgstr ""
 
+#, python-format
+msgid "Unlock the folder '%s'?"
+msgstr ""
+
 msgid "Unmark As Dedicated 3D Service"
 msgstr ""
 
@@ -25652,6 +25718,9 @@ msgstr ""
 
 msgid "Use official channel numbering"
 msgstr "Usar a numeração oficial dos canais"
+
+msgid "Use one connection for IPTV playback and recording"
+msgstr ""
 
 msgid "Use only DNSSEC servers"
 msgstr ""
@@ -26553,6 +26622,9 @@ msgstr ""
 msgid "When enabled, action map data will be added to the debug log file."
 msgstr ""
 
+msgid "When enabled, allow Samba logins from old devices or Windows systems that still use NTLMv1. Not recommended: NTLMv1 is insecure and can expose your receiver and network to attackers. Only enable this as a last resort if login fails with the correct password."
+msgstr ""
+
 msgid "When enabled, allow Samba network access without a password."
 msgstr ""
 
@@ -26674,6 +26746,9 @@ msgid "When enabled, obtain the IP address, subnet mask, gateway, and DNS settin
 msgstr ""
 
 msgid "When enabled, opkg package manager output data will be added to the debug log file."
+msgstr ""
+
+msgid "When enabled, playback and recording of the same IPTV stream (service type 1) share one connection to the provider. Use this when your provider allows only one connection at a time."
 msgstr ""
 
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
