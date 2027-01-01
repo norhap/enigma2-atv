@@ -40,7 +40,6 @@ compile
 .dirstamp
 mipsel-oe-linux-libtool
 doxy/
-tests/
 *.vsidx
 *.ipch
 *.db
@@ -53,5 +52,6 @@ tests/
 /.vs
 .vscode
 path/
+tests/
 .claude
 __pycache__
